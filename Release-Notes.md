@@ -1,4 +1,12 @@
-#Sprint 25: 11-16-2016
+#12-5-2016: Urgent Feature Release
+
+* [#135246471] - added functions for first come / first serve template changes for 168 Hyde relisting
+
+#11-23-2016: Urgent Feature Release
+
+* [#131769775] - added hardcoded listing prefs for 30 Dore
+
+#11-16-2016: Sprint 25
 
 __Primary New Features__ in bold below
 

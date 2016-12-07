@@ -17,6 +17,14 @@ __Primary New Features__ are in bold.
 * __[#118884683] - Browse Listings: created collapsible sections for Lottery Results and Additional Results (eligibility not matched)__
 * __Features/html page titles #132785993 (#542)__
 
+* [#133465385] - Show min-max income for listing units (#543)
+* __Features/primary applicant checks "I don't have an address", show them NRHP #131823739 (#540)__
+* __Features/Addl household member "no address" option (+ NRHP) #132935483 (#535)__
+* Latest Translations (#546)
+* [#133202489] - added proper form validation to password reset form (#537)
+* __Features/show general pool warning for no preferences #133299907 (#538)__
+* Features/add general lottery notice to review #133540679 (#541)
+
 #12-6-2016: Urgent Feature Release
 
 * [#135246471] - added functions for first come / first serve template changes for 168 Hyde relisting

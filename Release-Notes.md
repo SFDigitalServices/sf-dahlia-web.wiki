@@ -1,5 +1,13 @@
 __Primary New Features__ are in bold.
 
+#12-15-2016: Sprint 26 final release (L7 launch) including sidebar updates
+* [#136227357] - bugfix - attach any temp session files to user upon registration (#580)
+* Features/urgent feature fix updates to l seven sidebar #136198423 (#578)
+* __[#136061827] - removed old hardcoded elements for 280 Brighton and repurposed sidebar hardcoding for L Seven (#575)__
+* Features/urgent feature removed applications behave like drafts #134621947 (#574)
+* __[#135822505] - send empty address for HH member if they have &quot;same address as applicant&quot; (#573)__ (fix for salesforce dupe data)
+* [#135988541] - Disable save and submit later button on submit
+
 #12-9-2016: Sprint 26 (mid-sprint Release for L7)
 
 * __Features/Neighborhood boundary uses project ID #126825353 (#567)__

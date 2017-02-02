@@ -1,6 +1,13 @@
 __Primary New Features__ are in bold.
 
+# 1-31-2017: Urgent Feature Release (Lottery Start Times)
+* Chores/set up cucumber for e2e #134472239 (#595) - completed refactoring of e2e tests into cucumber
+* Chores/e2e ci #134472139 (#596) - CI config for e2e tests    
+* __Bugs/pre lottery missing start date time #138292105 (#616)__
+
+
 #12-15-2016: Sprint 26 final release (L7 launch) including sidebar updates
+* [#136294265] - fixed hardcoded L Seven sidebar so that Continue Application button shows up (#582)
 * [#136227357] - bugfix - attach any temp session files to user upon registration (#580)
 * Features/urgent feature fix updates to l seven sidebar #136198423 (#578)
 * __[#136061827] - removed old hardcoded elements for 280 Brighton and repurposed sidebar hardcoding for L Seven (#575)__

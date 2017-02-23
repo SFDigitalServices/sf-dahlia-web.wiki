@@ -6,19 +6,19 @@ __Primary New Features__ are in bold.
 * __Multifamily Listings:__ 
   * TBD ...
 
-* General updates:
+* __General updates:__
   * [#136144753] Updated css so that svg in primary-tint elements are gray (#637)
   * [#138206531] Update chinese characters for language selection throughout app (#636)
   * Updated housing counselor info (barry's text update) (#639)
   * [#136223461] Remove mercy housing from additional resources
-* Short Form Application: 
+* __Short Form Application:__
   * __Features/prompt sign in before submitting #128266733 (#614)__
   * [#136294971] Bugfix - reassign primary applicant to preference on save draft (#605)
   * Features/Allow unborn children DOB #136131381 (#611)
   * [#136294271] Create timeout for geocoder to 10 seconds
   * [#128266445] updated email editable warning to be right beneath the email field on b2-contact page
   * Navigation Changes when User's Preference Info Changes #134623331 (#588)
-* Listings:
+* __Listings:__
   * [#137568467] Adds Special Notes section to single listing detail (#643)
   * [#138206771] Adds due date to Applications Closed header in sidebar (#645)
   * [#132632651] Remove end times on information sessions (#644)
@@ -30,7 +30,7 @@ __Primary New Features__ are in bold.
   * [#136967891] Show lottery results accordion when no open listings
   * [#136159045] Round down max monthly income for listing (#604)
   * [#135266329] fixed ng-if conditionals for Year_Built and Deposit_Max (#586)
-* Engineering chores / Accessibility:
+* __Engineering chores / Accessibility:__
   * [#135648371] got rid of some unnecessary aria attributes that were confusing screen readers
   * Features/mobile nav accessibility #135638981 (#585)
   * Features/add skip nav for screenreaders #131558119 (#593)
@@ -39,7 +39,7 @@ __Primary New Features__ are in bold.
   * [#138308775] Chores/Removes all references to claim submitted application (#632)  
   * Update rake to latest version (#612)
   * [#130994559] Update heroku buildpack config (#589)
-* GTM / Analytics / SEO:
+* __GTM / Analytics / SEO:__
   * [#137764757] Adds ability to track amount of time elapsed before clicking Apply Online (#631)
   * Features/GTM tracking for individual form fields and form timeouts #135073017, #134555669 (#587)
   * [#114738921] Autogenerate sitemap for SEO (#630)

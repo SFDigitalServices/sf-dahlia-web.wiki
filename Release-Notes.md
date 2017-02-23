@@ -4,7 +4,33 @@ __Primary New Features__ are in bold.
 #2-??-2017: Sprint 31 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
-  * TBD ...
+  * __[#135676979] Adds logic for displaying &#34;Waitlist/Available&#34; in browse grid using listing data (#629)__
+    * Features/mf waitlist available unit tags #133761237 (#556)
+  * __[#133485869] Priority Units description above browse listings grid (#628)__
+  * __Features/mf single listing max income table #133487111 (#607)__
+    * [#133487111] Fully functioning AMI chart and occupancy sections of single listing
+    * Features/mf single listing max income table #133486717 (#559)
+    * [#133486717] total refactor of AMI functions to support multiple charts
+  * __Features/mf browse listing units table #132255853 (#606)__
+    * [#132255853] Set up unitSummary tables for both general and reserved on Browse
+    * Features/mf browse listings units table v2 #132255853 (#623)
+    * [#132255853] Updates to browse listings units table
+  * [#118876289] Adds Service Onsite to single listing; refactors listing feature into directive (#601)
+  * __[#131920617] Single listing waitlist sidebar refactor__
+    * [#131920617] Single listing sidebar messaging for waitlist, available units
+    * [#131920617] Single listing sidebar messaging for waitlist, no available units
+    * [#131920617] added third case for waitlist sidebar when all units are available
+  * __Features/mf modified single listing eligibility #118875227 (#598)__
+    * [#118875227] added subsection before max income that includes details for the community type
+    * [#118875227] added content cards for priority units and reserved units that display the description (placeholder for now) and number of units for each type
+  * __Features/mf single listing group units by AMI #118875223 (#583)__
+    * [#118875223] bucketing of units by AMI on single listing
+    * [#118875223] dont break out unit tables if there is only one AMI type
+    * [#118875223] added logic for grouping different unit types into their respective tables/rows based on their features
+    * Features/mf api single listing min income #133486933 (#597)
+  * [#133486717] added show/hide at &#34;2x num of bedrooms&#34; cutoff point for AMI chart
+
+
 
 * __General updates:__
   * [#136144753] Updated css so that svg in primary-tint elements are gray (#637)

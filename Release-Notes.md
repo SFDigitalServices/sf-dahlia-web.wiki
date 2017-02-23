@@ -12,7 +12,6 @@ __Primary New Features__ are in bold.
   * Updated housing counselor info (barry's text update) (#639)
   * [#136223461] - Remove mercy housing from additional resources
 * Short Form Application: 
-  * [#138308775] (chore) Removes all references to claim submitted application (#632)  
   * __Features/prompt sign in before submitting #128266733 (#614)__
   * [#136294971] - Bugfix - reassign primary applicant to preference on save draft (#605)
   * Features/Allow unborn children DOB #136131381 (#611)
@@ -37,12 +36,14 @@ __Primary New Features__ are in bold.
   * Features/add skip nav for screenreaders #131558119 (#593)
   * Bugs/focus on top after navigation #136151843 (#594)
   * Chores/obscure access token in vcr #138268211 (#624)
+  * [#138308775] Chores/Removes all references to claim submitted application (#632)  
   * Update rake to latest version (#612)
   * [#130994559] - Update heroku buildpack config (#589)
 * GTM / Analytics / SEO:
   * [#137764757] Adds ability to track amount of time elapsed before clicking Apply Online (#631)
   * Features/GTM tracking for individual form fields and form timeouts #135073017, #134555669 (#587)
   * [#114738921] - Autogenerate sitemap for SEO (#630)
+
 
 # 1-31-2017: Urgent Feature Release (Lottery Start Times)
 * Chores/set up cucumber for e2e #134472239 (#595) - completed refactoring of e2e tests into cucumber

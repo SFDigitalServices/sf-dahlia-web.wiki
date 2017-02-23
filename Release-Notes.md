@@ -13,11 +13,11 @@ __Primary New Features__ are in bold.
   * [#136223461] Remove mercy housing from additional resources
 * __Short Form Application:__
   * __Features/prompt sign in before submitting #128266733 (#614)__
-  * [#136294971] Bugfix - reassign primary applicant to preference on save draft (#605)
+  * __[#136294971] Bugfix - reassign primary applicant to preference on save draft (#605)__
   * Features/Allow unborn children DOB #136131381 (#611)
   * [#136294271] Create timeout for geocoder to 10 seconds
   * [#128266445] updated email editable warning to be right beneath the email field on b2-contact page
-  * Navigation Changes when User's Preference Info Changes #134623331 (#588)
+  * __Navigation Changes when User's Preference Info Changes #134623331 (#588)__
 * __Listings:__
   * [#137568467] Adds Special Notes section to single listing detail (#643)
   * [#138206771] Adds due date to Applications Closed header in sidebar (#645)

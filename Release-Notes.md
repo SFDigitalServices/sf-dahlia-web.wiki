@@ -1,9 +1,12 @@
 __Primary New Features__ are in bold.
 
 
-#2-??-2017: Sprint 31 release: Multifamily Listings
+#2-27(?)-2017: Sprint 31 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
+  * __Features/reserved priority language #138282699 (#619)__
+    * [#140359359] Updates Priority Unit name/description language on browse and single listing
+  * [#137819745] replace calculated available units with salesforce data (#635)
   * __[#135676979] Adds logic for displaying &#34;Waitlist/Available&#34; in browse grid using listing data (#629)__
     * Features/mf waitlist available unit tags #133761237 (#556)
   * __[#133485869] Priority Units description above browse listings grid (#628)__
@@ -38,6 +41,7 @@ __Primary New Features__ are in bold.
   * Updated housing counselor info (barry's text update) (#639)
   * [#136223461] Remove mercy housing from additional resources
 * __Short Form Application:__
+  * [#140451703] New DTHP description from POEditor
   * __Features/prompt sign in before submitting #128266733 (#614)__
   * __[#136294971] Bugfix - reassign primary applicant to preference on save draft (#605)__
   * Features/Allow unborn children DOB #136131381 (#611)

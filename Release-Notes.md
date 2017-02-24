@@ -1,7 +1,7 @@
 __Primary New Features__ are in bold.
 
 
-#2-27(?)-2017: Sprint 31 release: Multifamily Listings
+#3-1-2017: Sprint 31 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
   * __Features/reserved priority language #138282699 (#619)__

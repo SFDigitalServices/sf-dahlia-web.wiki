@@ -4,6 +4,7 @@ __Primary New Features__ are in bold.
 #3-1-2017: Sprint 31 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
+  * [#140866163] Minor bug fixes pre-MF release (#649)
   * __Features/reserved priority language #138282699 (#619)__
     * [#140359359] Updates Priority Unit name/description language on browse and single listing
   * [#137819745] replace calculated available units with salesforce data (#635)
@@ -49,6 +50,7 @@ __Primary New Features__ are in bold.
   * [#128266445] updated email editable warning to be right beneath the email field on b2-contact page
   * __Navigation Changes when User's Preference Info Changes #134623331 (#588)__
 * __Listings:__
+  * __Features/single listing sidebar updates #140171591 (#647)__
   * [#137568467] Adds Special Notes section to single listing detail (#643)
   * [#138206771] Adds due date to Applications Closed header in sidebar (#645)
   * [#132632651] Remove end times on information sessions (#644)
@@ -70,6 +72,7 @@ __Primary New Features__ are in bold.
   * Update rake to latest version (#612)
   * [#130994559] Update heroku buildpack config (#589)
 * __GTM / Analytics / SEO:__
+  * [#135071395] Setup GTM for Lottery Results actions (#641)
   * [#137764757] Adds ability to track amount of time elapsed before clicking Apply Online (#631)
   * Features/GTM tracking for individual form fields and form timeouts #135073017, #134555669 (#587)
   * [#114738921] Autogenerate sitemap for SEO (#630)

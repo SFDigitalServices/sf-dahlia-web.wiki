@@ -1,1 +1,146 @@
-Welcome to the sf-dahlia-web wiki!
+__Primary New Features__ are in bold.
+
+
+#3-1-2017: Sprint 31 release: Multifamily Listings
+
+* __Multifamily Listings:__ 
+  * [#140866163] Minor bug fixes pre-MF release (#649)
+  * __Features/reserved priority language #138282699 (#619)__
+    * [#140359359] Updates Priority Unit name/description language on browse and single listing
+  * [#137819745] replace calculated available units with salesforce data (#635)
+  * __[#135676979] Adds logic for displaying &#34;Waitlist/Available&#34; in browse grid using listing data (#629)__
+    * Features/mf waitlist available unit tags #133761237 (#556)
+  * __[#133485869] Priority Units description above browse listings grid (#628)__
+  * __Features/mf single listing max income table #133487111 (#607)__
+    * [#133487111] Fully functioning AMI chart and occupancy sections of single listing
+    * Features/mf single listing max income table #133486717 (#559)
+    * [#133486717] total refactor of AMI functions to support multiple charts
+  * __Features/mf browse listing units table #132255853 (#606)__
+    * [#132255853] Set up unitSummary tables for both general and reserved on Browse
+    * Features/mf browse listings units table v2 #132255853 (#623)
+    * [#132255853] Updates to browse listings units table
+  * [#118876289] Adds Service Onsite to single listing; refactors listing feature into directive (#601)
+  * __[#131920617] Single listing waitlist sidebar refactor__
+    * [#131920617] Single listing sidebar messaging for waitlist, available units
+    * [#131920617] Single listing sidebar messaging for waitlist, no available units
+    * [#131920617] added third case for waitlist sidebar when all units are available
+  * __Features/mf modified single listing eligibility #118875227 (#598)__
+    * [#118875227] added subsection before max income that includes details for the community type
+    * [#118875227] added content cards for priority units and reserved units that display the description (placeholder for now) and number of units for each type
+  * __Features/mf single listing group units by AMI #118875223 (#583)__
+    * [#118875223] bucketing of units by AMI on single listing
+    * [#118875223] dont break out unit tables if there is only one AMI type
+    * [#118875223] added logic for grouping different unit types into their respective tables/rows based on their features
+    * Features/mf api single listing min income #133486933 (#597)
+  * [#133486717] added show/hide at &#34;2x num of bedrooms&#34; cutoff point for AMI chart
+
+
+
+* __General updates:__
+  * [#136144753] Updated css so that svg in primary-tint elements are gray (#637)
+  * [#138206531] Update chinese characters for language selection throughout app (#636)
+  * Updated housing counselor info (barry's text update) (#639)
+  * [#136223461] Remove mercy housing from additional resources
+* __Short Form Application:__
+  * [#140451703] New DTHP description from POEditor
+  * __Features/prompt sign in before submitting #128266733 (#614)__
+  * __[#136294971] Bugfix - reassign primary applicant to preference on save draft (#605)__
+  * Features/Allow unborn children DOB #136131381 (#611)
+  * [#136294271] Create timeout for geocoder to 10 seconds
+  * [#128266445] updated email editable warning to be right beneath the email field on b2-contact page
+  * __Navigation Changes when User's Preference Info Changes #134623331 (#588)__
+* __Listings:__
+  * [#140976435] Adds toggle for blank paper application pickup
+  * __Features/single listing sidebar updates #140171591 (#647)__
+  * [#137568467] Adds Special Notes section to single listing detail (#643)
+  * [#138206771] Adds due date to Applications Closed header in sidebar (#645)
+  * [#132632651] Remove end times on information sessions (#644)
+  * [#131190767] Adds styles for improving printability of browse listings page (#633)
+  * [#135787337] Updated single listing eligibility text on remaining units (#622)
+  * [#136278967] Updated link to criminal background (#621)
+  * [#136156321] Adds stripMostTags function to fix &#34;Additional Info&#34; section on Listing (#609)
+  * [#135979971] Browse listing Lottery Results - Updated styles to prevent overlapping of header
+  * [#136967891] Show lottery results accordion when no open listings
+  * [#136159045] Round down max monthly income for listing (#604)
+  * [#135266329] fixed ng-if conditionals for Year_Built and Deposit_Max (#586)
+* __Engineering chores / Accessibility:__
+  * [#135648371] got rid of some unnecessary aria attributes that were confusing screen readers
+  * Features/mobile nav accessibility #135638981 (#585)
+  * Features/add skip nav for screenreaders #131558119 (#593)
+  * Bugs/focus on top after navigation #136151843 (#594)
+  * Chores/obscure access token in vcr #138268211 (#624)
+  * [#138308775] Chores/Removes all references to claim submitted application (#632)  
+  * Update rake to latest version (#612)
+  * [#130994559] Update heroku buildpack config (#589)
+* __GTM / Analytics / SEO:__
+  * [#135071395] Setup GTM for Lottery Results actions (#641)
+  * [#137764757] Adds ability to track amount of time elapsed before clicking Apply Online (#631)
+  * Features/GTM tracking for individual form fields and form timeouts #135073017, #134555669 (#587)
+  * [#114738921] Autogenerate sitemap for SEO (#630)
+
+
+# 1-31-2017: Urgent Feature Release (Lottery Start Times)
+* Chores/set up cucumber for e2e #134472239 (#595) - completed refactoring of e2e tests into cucumber
+* Chores/e2e ci #134472139 (#596) - CI config for e2e tests    
+* __Bugs/pre lottery missing start date time #138292105 (#616)__
+
+
+#12-15-2016: Sprint 26 final release (L7 launch) including sidebar updates
+* [#136294265] - fixed hardcoded L Seven sidebar so that Continue Application button shows up (#582)
+* [#136227357] - bugfix - attach any temp session files to user upon registration (#580)
+* Features/urgent feature fix updates to l seven sidebar #136198423 (#578)
+* __[#136061827] - removed old hardcoded elements for 280 Brighton and repurposed sidebar hardcoding for L Seven (#575)__
+* Features/urgent feature removed applications behave like drafts #134621947 (#574)
+* __[#135822505] - send empty address for HH member if they have &quot;same address as applicant&quot; (#573)__ (fix for salesforce dupe data)
+* [#135988541] - Disable save and submit later button on submit
+
+#12-9-2016: Sprint 26 (mid-sprint Release for L7)
+
+* __Features/Neighborhood boundary uses project ID #126825353 (#567)__
+* Bugs/unable to close lottery modal iOS #134821233 (#569)
+* [#134111269] - added feedback survey link to application confirmation email (#568)
+* [#133069055] - prevent form submit in accountcontroller if form is invalid (#565)
+* [#134451133] - updated VCR specs and refactored GIS services and notifications
+* __[#134451133] - Add email error notifications for ArcGIS services__
+* [#135309637] - force applicationSubmittedDate to use America/Los_Angeles timezone instead of user local time
+* [#135145517] - Resolve angular-translate version in bower.json (#558)
+* [#133299907] - updated general lottery notice page to use translations file
+* [#134872227] - Fix issue with sessionStorage not being available (e.g. Safari Private Window)
+* __[#130778859] - Short Form: Dynamically display preference availability (#548)__
+* [#133343825] - Updated housing counselors content (#553)
+* __[#118884683] - Browse Listings: created collapsible sections for Lottery Results and Additional Results (eligibility not matched)__
+* __Features/html page titles #132785993 (#542)__
+
+* [#133465385] - Show min-max income for listing units (#543)
+* __Features/primary applicant checks "I don't have an address", show them NRHP #131823739 (#540)__
+* __Features/Addl household member "no address" option (+ NRHP) #132935483 (#535)__
+* Latest Translations (#546)
+* [#133202489] - added proper form validation to password reset form (#537)
+* __Features/show general pool warning for no preferences #133299907 (#538)__
+* Features/add general lottery notice to review #133540679 (#541)
+
+#12-6-2016: Urgent Feature Release
+
+* [#135246471] - added functions for first come / first serve template changes for 168 Hyde relisting
+
+#11-23-2016: Urgent Feature Release
+
+* [#131769775] - added hardcoded listing prefs for 30 Dore
+
+#11-16-2016: Sprint 25
+
+* [#132350717] - upgraded ng-file-upload package to fix the issues with proof uploads
+* added same geocoding error catch for householdmember
+* [#131850083] - reverted modal close
+* fixed geocoding error callback to let you proceed
+* set up GEOCODING_SERVICE_URL as an env variable to test geocoding service being down
+* [#130674079] - Wrote missing short form service spec
+* Chores/listingservice and ctrl tests #130673383 (#530)
+* [#133934987] - bugfix for re-initialization of liveWork combo checkbo… (#536)
+* __[#131917981] - no data in lottery, but there IS a PDF, Lottery Results button just links directly to PDF (#525)__
+* __[#128541955] - Features/listing preference refactor (#524)__
+* [#133934987] - bugfix for re-initialization of liveWork combo checkbox (#528)
+* [#134098739] - unlocked HH member DOB fields (should not be locked if loggedIn)
+* [#134039597] - added Northpoint Vistas to hardcoded button list
+* [#133888013] - added 3445 Geary to the hardcoded &quot;Download Lottery Results&quot; list
+* Bug - upload file validation (#519)

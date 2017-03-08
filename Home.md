@@ -1,6 +1,30 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## 3-14-2017: Sprint 33 release
+
+__*__ indicates pending acceptance
+
+* __Short Form Application__:
+  * __Preferences edits: intro page, order, and new text on COP/DTHP #138684323__
+  * __New page for Neighborhood + Live #138684311__ *
+    * Adds optOut functionality
+    * Copies NRHP preference details to liveInSf
+    * Adds new "preference warning" alert box when you do not select NRHP/LiveWork
+    * Better handling of cancelOptOut and cancelPreference
+  * __Make address required for primary and household members #140504997__
+  * Let user continue with un-standardized address if EasyPost API is non-responsive #138280079
+  * Bugfix: "Forgot Password" link on review sign in page at the end of application #140503447 *
+  * Link within Read More on COP/DTHP #141224273 *
+* __Listings__:
+  * NRHP button remains on sidebar until the lottery results are posted #139510873 *
+  * Keep lottery info up until Lottery Results are posted on single listing sidebar #138863587 *
+  * Multifamily Listings: Waitlist Sidebar Updates #138457143 *
+* __Engineering Chores / Accessibility__:
+  * Invalid Entry Bug Persisting on form fields in multiple browsers and screen readers #137308885 *
+
+  
+  
 
 ## 3-1-2017: Sprint 31 release: Multifamily Listings
 

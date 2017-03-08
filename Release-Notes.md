@@ -50,6 +50,7 @@ __Primary New Features__ are in bold.
   * [#128266445] updated email editable warning to be right beneath the email field on b2-contact page
   * __Navigation Changes when User's Preference Info Changes #134623331 (#588)__
 * __Listings:__
+  * [#140976435] Adds toggle for blank paper application pickup
   * __Features/single listing sidebar updates #140171591 (#647)__
   * [#137568467] Adds Special Notes section to single listing detail (#643)
   * [#138206771] Adds due date to Applications Closed header in sidebar (#645)

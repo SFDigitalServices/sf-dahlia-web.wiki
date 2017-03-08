@@ -1,7 +1,8 @@
+# Release Notes
 __Primary New Features__ are in bold.
 
 
-#3-1-2017: Sprint 31 release: Multifamily Listings
+## 3-1-2017: Sprint 31 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
   * [#140866163] Minor bug fixes pre-MF release (#649)
@@ -79,13 +80,13 @@ __Primary New Features__ are in bold.
   * [#114738921] Autogenerate sitemap for SEO (#630)
 
 
-# 1-31-2017: Urgent Feature Release (Lottery Start Times)
+## 1-31-2017: Urgent Feature Release (Lottery Start Times)
 * Chores/set up cucumber for e2e #134472239 (#595) - completed refactoring of e2e tests into cucumber
 * Chores/e2e ci #134472139 (#596) - CI config for e2e tests    
 * __Bugs/pre lottery missing start date time #138292105 (#616)__
 
 
-#12-15-2016: Sprint 26 final release (L7 launch) including sidebar updates
+## 12-15-2016: Sprint 26 final release (L7 launch) including sidebar updates
 * [#136294265] - fixed hardcoded L Seven sidebar so that Continue Application button shows up (#582)
 * [#136227357] - bugfix - attach any temp session files to user upon registration (#580)
 * Features/urgent feature fix updates to l seven sidebar #136198423 (#578)
@@ -94,7 +95,7 @@ __Primary New Features__ are in bold.
 * __[#135822505] - send empty address for HH member if they have &quot;same address as applicant&quot; (#573)__ (fix for salesforce dupe data)
 * [#135988541] - Disable save and submit later button on submit
 
-#12-9-2016: Sprint 26 (mid-sprint Release for L7)
+## 12-9-2016: Sprint 26 (mid-sprint Release for L7)
 
 * __Features/Neighborhood boundary uses project ID #126825353 (#567)__
 * Bugs/unable to close lottery modal iOS #134821233 (#569)
@@ -119,15 +120,15 @@ __Primary New Features__ are in bold.
 * __Features/show general pool warning for no preferences #133299907 (#538)__
 * Features/add general lottery notice to review #133540679 (#541)
 
-#12-6-2016: Urgent Feature Release
+## 12-6-2016: Urgent Feature Release
 
 * [#135246471] - added functions for first come / first serve template changes for 168 Hyde relisting
 
-#11-23-2016: Urgent Feature Release
+## 11-23-2016: Urgent Feature Release
 
 * [#131769775] - added hardcoded listing prefs for 30 Dore
 
-#11-16-2016: Sprint 25
+## 11-16-2016: Sprint 25
 
 * [#132350717] - upgraded ng-file-upload package to fix the issues with proof uploads
 * added same geocoding error catch for householdmember

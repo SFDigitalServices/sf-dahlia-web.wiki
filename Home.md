@@ -7,7 +7,7 @@ __*__ indicates pending acceptance
 
 * __Short Form Application__:
   * __Preferences edits: intro page, order, and new text on COP/DTHP #138684323__
-  * __New page for Neighborhood + Live #138684311__ *
+  * __New page for Neighborhood + Live #138684311__
     * Adds optOut functionality
     * Copies NRHP preference details to liveInSf
     * Adds new "preference warning" alert box when you do not select NRHP/LiveWork

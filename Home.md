@@ -12,6 +12,7 @@ __*__ indicates pending acceptance
     * Copies NRHP preference details to liveInSf
     * Adds new "preference warning" alert box when you do not select NRHP/LiveWork
     * Better handling of cancelOptOut and cancelPreference
+    * Remove Live Pref if someone who claimed NRHP+Live changes address out of NRHP zone
   * __Make address required for primary and household members #140504997__
   * Let user continue with un-standardized address if EasyPost API is non-responsive #138280079
   * Bugfix: "Forgot Password" link on review sign in page at the end of application #140503447 *

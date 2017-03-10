@@ -15,14 +15,14 @@ __*__ indicates pending acceptance
     * Remove Live Pref if someone who claimed NRHP+Live changes address out of NRHP zone
   * __Make address required for primary and household members #140504997__
   * Let user continue with un-standardized address if EasyPost API is non-responsive #138280079
-  * Bugfix: "Forgot Password" link on review sign in page at the end of application #140503447 *
-  * Link within Read More on COP/DTHP #141224273 *
+  * Bugfix: "Forgot Password" link on review sign in page at the end of application #140503447
+  * Link within Read More on COP/DTHP #141224273
 * __Listings__:
-  * NRHP button remains on sidebar until the lottery results are posted #139510873 *
-  * Keep lottery info up until Lottery Results are posted on single listing sidebar #138863587 *
+  * NRHP button remains on sidebar until the lottery results are posted #139510873
+  * Keep lottery info up until Lottery Results are posted on single listing sidebar #138863587
   * Multifamily Listings: Waitlist Sidebar Updates #138457143 *
 * __Engineering Chores / Accessibility__:
-  * Invalid Entry Bug Persisting on form fields in multiple browsers and screen readers #137308885 *
+  * Invalid Entry Bug Persisting on form fields in multiple browsers and screen readers #137308885
 
   
   

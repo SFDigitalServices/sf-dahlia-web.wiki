@@ -20,7 +20,6 @@ __*__ indicates pending acceptance
 * __Listings__:
   * NRHP button remains on sidebar until the lottery results are posted #139510873
   * Keep lottery info up until Lottery Results are posted on single listing sidebar #138863587
-  * Multifamily Listings: Waitlist Sidebar Updates #138457143 *
 * __Engineering Chores / Accessibility__:
   * Invalid Entry Bug Persisting on form fields in multiple browsers and screen readers #137308885
 

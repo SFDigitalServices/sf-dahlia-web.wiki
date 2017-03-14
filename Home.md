@@ -26,7 +26,7 @@ __*__ indicates pending acceptance
   
   
 
-## 3-1-2017: Sprint 31 release: Multifamily Listings
+## 3-2-2017: Sprint 32 release: Multifamily Listings
 
 * __Multifamily Listings:__ 
   * [#140866163] Minor bug fixes pre-MF release (#649)

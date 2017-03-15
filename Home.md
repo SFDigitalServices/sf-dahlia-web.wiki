@@ -20,6 +20,10 @@ __Primary New Features__ are in bold.
   * Keep lottery info up until Lottery Results are posted on single listing sidebar #138863587
 * __Engineering Chores / Accessibility__:
   * Invalid Entry Bug Persisting on form fields in multiple browsers and screen readers #137308885
+* __Bugfixes__:
+  * Prevents spinner from staying on screen for "Email already in use" error #141736837 
+  * Fixes style of Application Deadline banner on mobile layout #141812085 
+  * Fixes flow where NRHP + LiveWork can get you stuck #141813743 
 
   
   

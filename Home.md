@@ -1,7 +1,7 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## 3-16-2017: Sprint 33 release
+## 3-21-2017: Sprint 33 release
 
 * __Short Form Application__:
   * __Preferences edits: intro page, order, and new text on COP/DTHP #138684323__

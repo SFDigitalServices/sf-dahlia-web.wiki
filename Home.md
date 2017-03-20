@@ -23,7 +23,8 @@ __Primary New Features__ are in bold.
 * __Bugfixes__:
   * Prevents spinner from staying on screen for "Email already in use" error #141736837 
   * Fixes style of Application Deadline banner on mobile layout #141812085 
-  * Fixes flow where NRHP + LiveWork can get you stuck #141813743 
+  * Fixes flow where NRHP + LiveWork can get you stuck #141813743
+  * Create an Account post Anonymous Application Submission #141844541
 
   
   

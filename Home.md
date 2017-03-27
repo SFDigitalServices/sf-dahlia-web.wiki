@@ -5,7 +5,7 @@ __Primary New Features__ are in bold.
 
 - Update Geocoding to use new service #142275641
 - Make "Do not apply online and also send in a paper application." on the sidebar dynamic #140878885
-Content updates to review-sign-in page #140728817 (#676)
+- Content updates to review-sign-in page #140728817
 - Multifamily listing waitlist sidebar updates #138457143
 - __Engineering Chores:__
   - Adds GTM event for account creation #139762319

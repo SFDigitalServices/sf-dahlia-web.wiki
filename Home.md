@@ -1,7 +1,7 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## 3-28-2017: Sprint 34 Release
+## 3-30-2017: Sprint 34 Release
 
 - Updates to ArcGIS Geocoder + Neighborhood Service URLs #142275641
 - Make "Do not apply online and also send in a paper application." on the sidebar dynamic #140878885

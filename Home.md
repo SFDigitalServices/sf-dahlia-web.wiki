@@ -3,7 +3,7 @@ __Primary New Features__ are in bold.
 
 ## 3-28-2017: Sprint 34 Release
 
-- Update Geocoding to use new service #142275641
+- Updates to ArcGIS Geocoder + Neighborhood Service URLs #142275641
 - Make "Do not apply online and also send in a paper application." on the sidebar dynamic #140878885
 - Content updates to review-sign-in page #140728817
 - Multifamily listing waitlist sidebar updates #138457143
@@ -11,8 +11,9 @@ __Primary New Features__ are in bold.
   - Adds GTM event for account creation #139762319
 - __Bugfixes:__
   - Create an Acct post Anonymous Application Submission #141844541
-  - [#142250717] Fix units table styles in Safari and IE
-  - [#142265037] Corrects color contrast for waitlist sidebar
+  - Fix units table styles in Safari and IE #142250717
+  - Corrects color contrast for waitlist sidebar #142265037
+  - Fixes save draft + create account #142708955
 
 ## 3-21-2017: Sprint 33 release
 

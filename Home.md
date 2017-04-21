@@ -1,6 +1,26 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## 4-2?-2017: Sprint 36 Release
+* __Listings__:
+  * __Fix issues with Lottery Results accordion/section on Browse Listings #141982743 (#694)__
+* __Short Form Application__:
+  * __Added label mapping for 5th priority type - mobility/hearing/vision #141853629__
+  * __Request additional info on geocoder, store data in salesforce #136132929 (#684)__
+* __Bugfixes__:
+  * __Unchecking COP/DTHP doesn't unclaim the preference #139008825 (#699)__
+  * __Redirect users to listings page when visiting invalid listing URL #143055925 (#706)__
+  * Prevent ability for user to skip invalid pages using short form nav #143458879 (#700)
+  * Adds &#34;t-ch&#34; class to Chinese download link #142094685 (#697)
+  * Fix listing link in print review screen #142152729 (#695)
+* __Content Updates__:
+  * Update homepage text, currently says ONLY BMR. Move text into POEditor #143267273
+  * Updated additional resource Compass One Home name #140087999 (#708)
+  * Removed related programs and BMR on listing page #142647663  
+* __Engineering Chores__:
+  * E2E test update for master + pre-pref-refactor (#705)
+  * Updates to phantomjs 2.1.1 from version 1.9.8 (#709)
+
 ## 3-30-2017: Sprint 34 Release
 
 - Updates to ArcGIS Geocoder + Neighborhood Service URLs #142275641

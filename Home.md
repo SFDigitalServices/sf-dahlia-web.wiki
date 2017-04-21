@@ -1,7 +1,7 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## 4-25(?)-2017: Sprint 36 Release
+## 4-25?-2017: Sprint 36 Release
 * __Listings__:
   * __Fix issues with Lottery Results accordion/section on Browse Listings #141982743 (#694)__
 * __Short Form Application__:

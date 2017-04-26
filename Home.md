@@ -4,6 +4,7 @@ __Primary New Features__ are in bold.
 ## 4-25?-2017: Sprint 36 Release
 * __Listings__:
   * __Fix issues with Lottery Results accordion/section on Browse Listings #141982743 (#694)__
+  * Update logic for categorizing upcoming/lottery listings (if lottery date has passed, listing shows in Lottery Results section) #715
 * __Short Form Application__:
   * __Added label mapping for 5th priority type - mobility/hearing/vision #141853629__
   * __Request additional info on geocoder, store data in salesforce #136132929 (#684)__

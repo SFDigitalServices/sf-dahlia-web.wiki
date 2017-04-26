@@ -17,6 +17,7 @@ __Primary New Features__ are in bold.
   * Update homepage text, currently says ONLY BMR. Move text into POEditor #143267273
   * Updated additional resource Compass One Home name #140087999 (#708)
   * Removed related programs and BMR on listing page #142647663  
+  * Adds additional page titles for Account and Applications pages #134740267 (#711)
 * __Engineering Chores__:
   * E2E test update for master + pre-pref-refactor (#705)
   * Updates to phantomjs 2.1.1 from version 1.9.8 (#709)

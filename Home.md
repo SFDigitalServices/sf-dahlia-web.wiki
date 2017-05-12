@@ -1,6 +1,14 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## 5-16-2017: Sprint 38 mini Release
+This release just contains some small bugfixes and updates from `master`, while epic branches `multifamily` and `multilingual` are still awaiting completion. 
+
+- Features/Add HEAP Analytics logo to footer #136967793
+- Features/hide get directions leasing agent sidebar #142977685
+- Bugs/Error state on add household member #144550327
+- __Bugs/Alternate contact address should not be required #144416975__
+
 ## 4-27-2017: Sprint 36 Release
 * __Listings__:
   * __Fix issues with Lottery Results accordion/section on Browse Listings #141982743 (#694)__

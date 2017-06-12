@@ -51,7 +51,7 @@ Multilingual chores
 - Change URLs in Google Analytics to allow for Multilingual URLS [#144000241](https://www.pivotaltracker.com/story/show/144000241)
 
 ## Preference Refactor / Multi-family Short Form
-Coordinated deploy with Salesforce
+Coordinated deploy with Salesforce, date TBD
 
 Preference refactor features
 - Listing Preference details on each listing details page [#128541955](https://www.pivotaltracker.com/story/show/128541955)

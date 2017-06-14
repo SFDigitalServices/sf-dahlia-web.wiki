@@ -1,6 +1,13 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## 6-16-2017: Sprint 40 mini Release
+- __Features/language landing pages #146652657 (#766)__
+- Features/Exact application fee #140900163 (#763)
+- Bugs/Update order of info on app submit confirmation email #145360521 (#759)
+- __Chores/optimize caching #144251065 (#753)__
+- Features/Dynamically show SASE message based on listing SASE field #142564631 (#745)
+
 ## 5-17-2017: Sprint 38 mini Release
 This release just contains some small bugfixes and updates from `master`, while epic branches `multifamily` and `multilingual` are still awaiting completion. 
 

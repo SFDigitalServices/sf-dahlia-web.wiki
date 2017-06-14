@@ -5,10 +5,19 @@ __Primary New Features__ are in bold.
 This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages.
 
 - __Features/language landing pages #146652657 (#766)__
-- Features/Exact application fee #140900163 (#763)
-- Bugs/Update order of info on app submit confirmation email #145360521 (#759)
 - __Chores/optimize caching #144251065 (#753)__
-- Features/Dynamically show SASE message based on listing SASE field #142564631 (#745)
+- Listings:
+  - __Features/multiple reserved types #137567887 (#761)__
+  - Features/Add accessibility labels to unit accessibility column #142811409 (#758)
+  - Features/Updated logic for moving listings from Upcoming to Lottery Results #145793065 (#764)
+  - Features/SRO description #143749219 (#757)
+  - Features/Add building selection criteria to listing #144493199 (#760)
+  - Features/Exact application fee #140900163 (#763)
+  - Features/Dynamically show SASE message based on listing SASE field #142564631 (#745)
+- Accounts:
+  - Bugs/Unable to use special characters in creating a password #140704113 (#762)
+- Applications:
+  - Bugs/Update order of info on app submit confirmation email #145360521 (#759)
 
 ## 5-17-2017: Sprint 38 mini Release
 This release just contains some small bugfixes and updates from `master`, while epic branches `multifamily` and `multilingual` are still awaiting completion. 

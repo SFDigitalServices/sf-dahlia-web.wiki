@@ -2,6 +2,8 @@
 __Primary New Features__ are in bold.
 
 ## 6-16-2017: Sprint 40 mini Release
+This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages.
+
 - __Features/language landing pages #146652657 (#766)__
 - Features/Exact application fee #140900163 (#763)
 - Bugs/Update order of info on app submit confirmation email #145360521 (#759)

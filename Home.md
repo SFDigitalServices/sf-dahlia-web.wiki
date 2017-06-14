@@ -1,7 +1,7 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## 5-16-2017: Sprint 38 mini Release
+## 5-17-2017: Sprint 38 mini Release
 This release just contains some small bugfixes and updates from `master`, while epic branches `multifamily` and `multilingual` are still awaiting completion. 
 
 - Features/Add HEAP Analytics logo to footer #136967793

@@ -5,7 +5,10 @@ __Primary New Features__ are in bold.
 This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages.
 
 - __Features/language landing pages #146652657 (#766)__
+- Features/Update privacy policy text #143887647 (#770)
+- Features/Remove options from Additional Housing Opportunities Page #143691589 (#771)
 - __Chores/optimize caching #144251065 (#753)__
+- Chores/e2e proof attachments #144587401 (#767)
 - Listings:
   - __Features/multiple reserved types #137567887 (#761)__
   - Features/Add accessibility labels to unit accessibility column #142811409 (#758)
@@ -14,8 +17,6 @@ This release contains some additional updates to `master`, most notably some per
   - Features/Add building selection criteria to listing #144493199 (#760)
   - Features/Exact application fee #140900163 (#763)
   - Features/Dynamically show SASE message based on listing SASE field #142564631 (#745)
-  - Features/Update privacy policy text #143887647 (#770)
-  - Features/Remove options from Additional Housing Opportunities Page #143691589 (#771)
 - Accounts:
   - Bugs/Unable to use special characters in creating a password #140704113 (#762)
 - Applications:

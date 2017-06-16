@@ -14,6 +14,8 @@ This release contains some additional updates to `master`, most notably some per
   - Features/Add building selection criteria to listing #144493199 (#760)
   - Features/Exact application fee #140900163 (#763)
   - Features/Dynamically show SASE message based on listing SASE field #142564631 (#745)
+  - Features/Update privacy policy text #143887647 (#770)
+  - Features/Remove options from Additional Housing Opportunities Page #143691589 (#771)
 - Accounts:
   - Bugs/Unable to use special characters in creating a password #140704113 (#762)
 - Applications:

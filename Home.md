@@ -1,14 +1,11 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## 6-16-2017: Sprint 40 mini Release
-This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages.
+## 6-22-2017: Sprint 40 mini Release
+This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages. There was also an important bugfix around primary applicants changing their name in a way that made them lose their attached preferences. 
 
 - __Features/language landing pages #146652657 (#766)__
-- Features/Update privacy policy text #143887647 (#770)
-- Features/Remove options from Additional Housing Opportunities Page #143691589 (#771)
 - __Chores/optimize caching #144251065 (#753)__
-- Chores/e2e proof attachments #144587401 (#767)
 - Listings:
   - __Features/multiple reserved types #137567887 (#761)__
   - Features/Add accessibility labels to unit accessibility column #142811409 (#758)
@@ -20,7 +17,9 @@ This release contains some additional updates to `master`, most notably some per
 - Accounts:
   - Bugs/Unable to use special characters in creating a password #140704113 (#762)
 - Applications:
+  - __Bugs/Urgent Fix for primary applicant name change #147545945 (#777)__
   - Bugs/Update order of info on app submit confirmation email #145360521 (#759)
+
 
 ## 5-17-2017: Sprint 38 mini Release
 This release just contains some small bugfixes and updates from `master`, while epic branches `multifamily` and `multilingual` are still awaiting completion. 

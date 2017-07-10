@@ -6,14 +6,14 @@ Note: autofilled applications start by copying all fields from a previous applic
 Autofill features
 (these features are already extracted so that they can be deployed separately from other epics)
 
-- Add 'Log in to Autofill' content to Get Started page [#142534427](https://www.pivotaltracker.com/story/show/142534427)
-- Current application is autofilled with values from most recent application [#144319275](https://www.pivotaltracker.com/story/show/144319275)
+- Features/Implement autofill get started sign in page [#142534427](https://www.pivotaltracker.com/story/show/142534427) (#750)
+- Features/autofill from most recent submitted app [#144319275](https://www.pivotaltracker.com/story/show/144319275) (#748)
 - Reset preferences in autofilled application [#141361685](https://www.pivotaltracker.com/story/show/141361685)
-- Add autofill preview screen to start of application [#141277359](https://www.pivotaltracker.com/story/show/141277359)
+- Features/autofill preview screen [#141277359](https://www.pivotaltracker.com/story/show/141277359) (#754)
 - Clear income fields after 30 days in autofilled application [#141361367](https://www.pivotaltracker.com/story/show/141361367)
 - Clear community screening question in autofilled applications [#144407791](https://www.pivotaltracker.com/story/show/144407791)
-- Reset shortform navigation for autofilled applications [#141362159](https://www.pivotaltracker.com/story/show/141362159)
-- Reset demographics details for each autofilled application [#141451371](https://www.pivotaltracker.com/story/show/141451371)
+- Features/autofill reset shortform nav [#141362159](https://www.pivotaltracker.com/story/show/141362159) (#752)  
+- Features/Reset demographics details for each autofilled application [#141451371](https://www.pivotaltracker.com/story/show/141451371) (#751)
 
 ## Multilingual Release
 end of July, or when translations are ready, which ever comes last

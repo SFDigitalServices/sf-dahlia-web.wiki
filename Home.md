@@ -1,6 +1,31 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## Sprint 42 Autofill Release
+
+- Listings
+  - Features/Update mobile css for browse listings #142889331 (#765)
+  - Features/mobile horizontal scroll #141712899 (#774)
+  - Features/More flexible setup for PDF preference list to support ADHP #145382063 (#778)
+  - Features/distinguish developer address listing #143215893 (#783)
+  - Features/full/remove carousel arrows for one image #143081413 (#787)
+- Autofill Stories
+  - Features/Implement autofill get started sign in page [#142534427](https://www.pivotaltracker.com/story/show/142534427) (#750)
+  - Features/autofill from most recent submitted app [#144319275](https://www.pivotaltracker.com/story/show/144319275) (#748)
+  - Features/Reset preferences in autofilled application [#141361685](https://www.pivotaltracker.com/story/show/141361685)
+  - Features/autofill preview screen [#141277359](https://www.pivotaltracker.com/story/show/141277359) (#754)
+  - Features/Clear income fields after 30 days in autofilled application [#141361367](https://www.pivotaltracker.com/story/show/141361367)
+  - Features/Clear community screening question in autofilled applications [#144407791](https://www.pivotaltracker.com/story/show/144407791)
+  - Features/autofill reset shortform nav [#141362159](https://www.pivotaltracker.com/story/show/141362159) (#752)  
+  - Features/Reset demographics details for each autofilled application [#141451371](https://www.pivotaltracker.com/story/show/141451371) (#751)
+- Chores
+  - Chores/full/e2e test full #144587363 (#784)
+  - Chores/full/e2e tests preference holder name change #147545945 (#785)
+  - Chores/Updates README with latest up-to-date instructions #147298437 (#786)
+  - Chores/Updating pattern library css #147965459 (#791)
+  - Chores/[e2e] Renames e2e files for better organization (#793)
+  - Chores/full/additional e2e error scenarios #143524213 (#795)
+
 ## 6-22-2017: Sprint 40 mini Release
 This release contains some additional updates to `master`, most notably some performance improvements and some content updates to the language welcome pages. There was also an important bugfix around primary applicants changing their name in a way that made them lose their attached preferences. 
 

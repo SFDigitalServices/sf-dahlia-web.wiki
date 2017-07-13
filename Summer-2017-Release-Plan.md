@@ -74,8 +74,8 @@ Multi-family short form features
 - Changing address requires user to reclaim preferences [#138866815](https://www.pivotaltracker.com/story/show/138866815)
 
 Autofill
- - Clear community screening question #144407791
- - Multifamily Autofill (Epic) #772 (includes autofill support for MF fields, e.g. ADA Priorities, Veteran/Disabled, public housing / rent Q's. Autofilled answers should be cleared out if not relevant for the listing)
+ - Clear community screening question [#144407791](https://www.pivotaltracker.com/story/show/144407791)
+ - Multifamily Autofill (Epic) (#772)[https://github.com/Exygy/sf-dahlia-web/pull/772] (includes autofill support for MF fields, e.g. ADA Priorities, Veteran/Disabled, public housing / rent Q's. Autofilled answers should be cleared out if not relevant for the listing)
 
 Bugfixes
  - Community Screening answer can be bypassed by using a direct URL [#145653375](https://www.pivotaltracker.com/story/show/145653375)

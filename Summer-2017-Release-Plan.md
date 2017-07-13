@@ -75,7 +75,7 @@ Multi-family short form features
 
 Autofill
  - Clear community screening question #144407791
- - Multifamily Autofill (Epic) #772 (includes autofill support for MF fields, e.g. ADA Priorities, Veteran/Disabled, public housing / rent Q's and to be cleared out if not relevant for the listing)
+ - Multifamily Autofill (Epic) #772 (includes autofill support for MF fields, e.g. ADA Priorities, Veteran/Disabled, public housing / rent Q's. Autofilled answers should be cleared out if not relevant for the listing)
 
 Bugfixes
  - Community Screening answer can be bypassed by using a direct URL [#145653375](https://www.pivotaltracker.com/story/show/145653375)

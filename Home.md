@@ -3,6 +3,8 @@ __Primary New Features__ are in bold.
 
 ## Sprint 42 Autofill Release
 
+- Applications
+  - Features/Autosize proof of preferences #146896555 (#789)
 - Listings
   - Features/Update mobile css for browse listings #142889331 (#765)
   - Features/mobile horizontal scroll #141712899 (#774)

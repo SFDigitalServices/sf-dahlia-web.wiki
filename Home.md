@@ -1,6 +1,11 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## Sprint 43? Release
+
+- Applications
+  - Features/full/update sogi questions #147369275 (#811)
+
 ## Sprint 42 Autofill Release
 
 - Applications

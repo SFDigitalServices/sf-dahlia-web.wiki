@@ -4,7 +4,7 @@ __Primary New Features__ are in bold.
 ## Sprint 43? Release
 
 - Applications
-  - Features/New "Sex at birth" question needs to be added to demographics page #147369129 (#811)
+  - Features/New "Sex at birth" question on demographics page #147369129 (#811)
   - Features/Update Sexual Orientation and Gender Identity (SOGI) questions on the demographics page #147369275 (#811)
 
 ## Sprint 42 Autofill Release

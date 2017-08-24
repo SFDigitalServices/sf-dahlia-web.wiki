@@ -4,23 +4,23 @@ __Primary New Features__ are in bold.
 ## Sprint 45 Release
 
 - Applications
-  - Features/full/Improved "Address not found" messaging #134624487 (#800)
-  - Features/full/update error messages for preferences #144559085 (#807)
+  - Features/Improved "Address not found" messaging #134624487 (#800)
+  - Features/update error messages for preferences #144559085 (#807)
 - Listings
-  - Features/full/remove mobile specific max income table layout #138390267 (#806)
-  - Features/full/single listing sro updates #143897499 (#797)
-  - Bugs/full/Leasing Agent Contact Info Missing #147719481 (#796)
+  - Features/remove mobile specific max income table layout #138390267 (#806)
+  - Features/single listing sro updates #143897499 (#797)
+  - Bugs/Leasing Agent Contact Info Missing #147719481 (#796)
 - Fixes/optimizations
-  - Bugs/full/missing image error #147486157 (#815)
-  - Features/full/auto resize listing images #128104539 (#817)
-  - Features/full/Google Page Speed optimizations #147236379 (#823)
-  - Features/full/optimize assets for pagespeed #144250921 (#825)
-  - Features/full/salesforce timeout alerts #147286031 (#830) (#846)
-  - Features/full/maintains scroll position when navigating back/forward #143082971 (#809)
+  - Bugs/missing image error #147486157 (#815)
+  - Features/auto resize listing images #128104539 (#817)
+  - Features/Google Page Speed optimizations #147236379 (#823)
+  - Features/optimize assets for pagespeed #144250921 (#825)
+  - Features/salesforce timeout alerts #147286031 (#830) (#846)
+  - Features/maintains scroll position when navigating back/forward #143082971 (#809)
 - Engineering chores
-  - Chores/full/test updates after Salesforce refresh  master (#827)
-  - Chores/full/e2e submit with all fields #148872273 (#833)
-  
+  - Chores/test updates after Salesforce refresh  master (#827)
+  - Chores/e2e submit with all fields #148872273 (#833)
+    
 ## Sprint 43 Release
 
 - Features/Custom maintenance mode page on heroku #135884985

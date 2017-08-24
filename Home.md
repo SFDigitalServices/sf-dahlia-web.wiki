@@ -1,6 +1,19 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## Sprint 45 Release
+
+- Fixes/optimizations
+  - Bugs/full/missing image error #147486157 (#815)
+  - Features/full/auto resize listing images #128104539 (#817)
+  - Features/full/Google Page Speed optimizations #147236379 (#823)
+  - Features/full/optimize assets for pagespeed #144250921 (#825)
+  - Features/full/salesforce timeout alerts #147286031 (#830) (#846)
+- Engineering chores
+  - Chores/full/Updates node/yarn versions #148800467 (#816)
+  - Chores/full/test updates after Salesforce refresh  master (#827)
+  - Chores/full/e2e submit with all fields #148872273 (#833)
+
 ## Sprint 43 Release
 
 - Features/Custom maintenance mode page on heroku #135884985

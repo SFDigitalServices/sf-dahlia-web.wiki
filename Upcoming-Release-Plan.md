@@ -59,7 +59,7 @@ Bugfixes
 
 ## Multilingual Release
 
-**Date:** As soon as Spanish translations are complete. May be released with multifamily if translations are ready.
+**Date:** As soon as Spanish translations are complete. May be released with multifamily if translations are ready. Additional translations will be released as soon as they are complete.
 
 **Release Testing Environment:** https://dahlia-full.herokuapp.com
 

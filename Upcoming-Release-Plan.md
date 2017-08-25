@@ -4,7 +4,7 @@
 
 **Release Testing Environment:** https://dahlia-exygy.herokuapp.com/
 
-**Git Branch:** master
+**Git Branch:** `master`
 
 **Features:** see release notes https://github.com/Exygy/sf-dahlia-web/wiki
 
@@ -15,7 +15,7 @@ Coordinated deploy with Salesforce
 
 **Release Testing Environment:** https://dahlia-full.herokuapp.com
 
-**Git Branch:** multifamily
+**Git Branch:** `multifamily`
 
 **Features:** see below
 
@@ -63,7 +63,7 @@ Bugfixes
 
 **Release Testing Environment:** https://dahlia-full.herokuapp.com
 
-**Git Branch:** multilingual
+**Git Branch:** `multilingual`
 
 **Features:** see below
 

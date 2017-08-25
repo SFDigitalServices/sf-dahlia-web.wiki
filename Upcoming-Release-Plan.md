@@ -1,46 +1,17 @@
-## Autofill Release
-Week of June 19
+## Sprint 45 Release
 
-Note: autofilled applications start by copying all fields from a previous application, and then we reset fields that need fresh data for the new application.
-
-Autofill features
-(these features are already extracted so that they can be deployed separately from other epics)
-
-- Features/Implement autofill get started sign in page [#142534427](https://www.pivotaltracker.com/story/show/142534427) (#750)
-- Features/autofill from most recent submitted app [#144319275](https://www.pivotaltracker.com/story/show/144319275) (#748)
-- Reset preferences in autofilled application [#141361685](https://www.pivotaltracker.com/story/show/141361685)
-- Features/autofill preview screen [#141277359](https://www.pivotaltracker.com/story/show/141277359) (#754)
-- Clear income fields after 30 days in autofilled application [#141361367](https://www.pivotaltracker.com/story/show/141361367)
-- Clear community screening question in autofilled applications [#144407791](https://www.pivotaltracker.com/story/show/144407791)
-- Features/autofill reset shortform nav [#141362159](https://www.pivotaltracker.com/story/show/141362159) (#752)  
-- Features/Reset demographics details for each autofilled application [#141451371](https://www.pivotaltracker.com/story/show/141451371) (#751)
-
-## Multilingual Release
-end of July, or when translations are ready, which ever comes last
-
-If multi-family short form is ready, deploy multi-family short form and multilingual together
-If multi-family short form is not ready, deploy multilingual by itself
-
-Multilingual features
-
-- Save Application Language to Salesforce [#143592575](https://www.pivotaltracker.com/story/show/143592575)
-- Get Started Page and Translation Setup [#141274609](https://www.pivotaltracker.com/story/show/141274609)
-- In Application Language switcher [#141275029](https://www.pivotaltracker.com/story/show/141275029)
-- Non-Latin character input error [#143664229](https://www.pivotaltracker.com/story/show/143664229)
-- Redirect to english pages when translation is not yet available [#143604927](https://www.pivotaltracker.com/story/show/143604927)
-- Translate browser warnings [#142184025](https://www.pivotaltracker.com/story/show/142184025)
-- Confirmation Emails in Multiple Languages [#141275793](https://www.pivotaltracker.com/story/show/141275793)
-- Chinese Language Updates [#141275571](https://www.pivotaltracker.com/story/show/141275571)
-- Alternative language links in <head> [#143596467](https://www.pivotaltracker.com/story/show/143596467)
-- Translate non-applications pages using Google Translate [#145890855](https://www.pivotaltracker.com/story/show/145890855)
-
-Multilingual chores
-
-- Finish refactor of Short Form translations to include repeater fields and dynamic options (including dropdown options in demographic survey) [#120224485](https://www.pivotaltracker.com/story/show/120224485)
-- Change URLs in Google Analytics to allow for Multilingual URLS [#144000241](https://www.pivotaltracker.com/story/show/144000241)
+Time: Week of Aug 28th
+Release Testing Environment: https://dahlia-exygy.herokuapp.com/
+Git Branch: master
+Features: see release notes https://github.com/Exygy/sf-dahlia-web/wiki
 
 ## Preference Refactor / Multi-family Short Form
-Coordinated deploy with Salesforce, date TBD
+Coordinated deploy with Salesforce
+
+Time: Week of Sept 11th
+Release Testing Environment: https://dahlia-full.herokuapp.com
+Git Branch: multifamily
+Features: see below
 
 Preference refactor features
 - Listing Preference details on each listing details page [#128541955](https://www.pivotaltracker.com/story/show/128541955)
@@ -79,5 +50,33 @@ Autofill
 
 Bugfixes
  - Community Screening answer can be bypassed by using a direct URL [#145653375](https://www.pivotaltracker.com/story/show/145653375)
+## Multilingual Release
+end of July, or when translations are ready, which ever comes last
+
+If multi-family short form is ready, deploy multi-family short form and multilingual together
+If multi-family short form is not ready, deploy multilingual by itself
+
+Multilingual Release
+
+Time: As soon as Spanish translations are complete. May be released with multifamily if translations are ready.
+Release Testing Environment: https://dahlia-full.herokuapp.com
+Git Branch: multilingual
+Features: see below
+
+- Save Application Language to Salesforce [#143592575](https://www.pivotaltracker.com/story/show/143592575)
+- Get Started Page and Translation Setup [#141274609](https://www.pivotaltracker.com/story/show/141274609)
+- In Application Language switcher [#141275029](https://www.pivotaltracker.com/story/show/141275029)
+- Non-Latin character input error [#143664229](https://www.pivotaltracker.com/story/show/143664229)
+- Redirect to english pages when translation is not yet available [#143604927](https://www.pivotaltracker.com/story/show/143604927)
+- Translate browser warnings [#142184025](https://www.pivotaltracker.com/story/show/142184025)
+- Confirmation Emails in Multiple Languages [#141275793](https://www.pivotaltracker.com/story/show/141275793)
+- Chinese Language Updates [#141275571](https://www.pivotaltracker.com/story/show/141275571)
+- Alternative language links in <head> [#143596467](https://www.pivotaltracker.com/story/show/143596467)
+- Translate non-applications pages using Google Translate [#145890855](https://www.pivotaltracker.com/story/show/145890855)
+
+Multilingual chores
+
+- Finish refactor of Short Form translations to include repeater fields and dynamic options (including dropdown options in demographic survey) [#120224485](https://www.pivotaltracker.com/story/show/120224485)
+- Change URLs in Google Analytics to allow for Multilingual URLS [#144000241](https://www.pivotaltracker.com/story/show/144000241)
 
 

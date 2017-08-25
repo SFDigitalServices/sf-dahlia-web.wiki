@@ -1,16 +1,22 @@
 ## Sprint 45 Release
 
-Time: Week of Aug 28th
+Date: Week of Aug 28th
+
 Release Testing Environment: https://dahlia-exygy.herokuapp.com/
+
 Git Branch: master
+
 Features: see release notes https://github.com/Exygy/sf-dahlia-web/wiki
 
 ## Preference Refactor / Multi-family Short Form
 Coordinated deploy with Salesforce
 
-Time: Week of Sept 11th
+Date: Week of Sept 11th
+
 Release Testing Environment: https://dahlia-full.herokuapp.com
+
 Git Branch: multifamily
+
 Features: see below
 
 Preference refactor features
@@ -58,9 +64,12 @@ If multi-family short form is not ready, deploy multilingual by itself
 
 Multilingual Release
 
-Time: As soon as Spanish translations are complete. May be released with multifamily if translations are ready.
+Date: As soon as Spanish translations are complete. May be released with multifamily if translations are ready.
+
 Release Testing Environment: https://dahlia-full.herokuapp.com
+
 Git Branch: multilingual
+
 Features: see below
 
 - Save Application Language to Salesforce [#143592575](https://www.pivotaltracker.com/story/show/143592575)

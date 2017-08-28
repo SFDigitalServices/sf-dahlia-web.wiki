@@ -6,6 +6,7 @@ __Primary New Features__ are in bold.
 - Applications
   - Features/Improved "Address not found" messaging #134624487 (#800)
   - Features/update error messages for preferences #144559085 (#807)
+  - Features/full/track autofill events in analytics #149184385 (#845)
 - Listings
   - Features/remove mobile specific max income table layout #138390267 (#806)
   - Features/single listing sro updates #143897499 (#797)

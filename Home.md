@@ -12,6 +12,7 @@ __Primary New Features__ are in bold.
   - Features/single listing sro updates #143897499 (#797)
   - Bugs/Leasing Agent Contact Info Missing #147719481 (#796)
 - Fixes/optimizations
+  - Features/activejob setup #146963669 (#768)
   - Bugs/missing image error #147486157 (#815)
   - Features/auto resize listing images #128104539 (#817)
   - Features/Google Page Speed optimizations #147236379 (#823)

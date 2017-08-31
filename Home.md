@@ -24,6 +24,8 @@ __Primary New Features__ are in bold.
   - Chores/e2e submit with all fields #148872273 (#833)
   - Chores/running tests in exygy salesforce environment #150576087 (#862)
   - Chores/Adds check.png as fallback for non-svg browsers #150682215 (#863)
+- Other
+  - +Housing page #150111282 (#851)
     
 ## Sprint 43 Release
 

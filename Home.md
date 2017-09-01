@@ -12,6 +12,7 @@ __Primary New Features__ are in bold.
   - Features/single listing sro updates #143897499 (#797)
   - Bugs/Leasing Agent Contact Info Missing #147719481 (#796)
   - Features/Update paper app urls #147307877 (#841)
+  - Bugs/toggle more fix #150566235 (#866)
 - Fixes/optimizations
   - Features/activejob setup #146963669 (#768)
   - Bugs/missing image error #147486157 (#815)

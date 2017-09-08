@@ -1,13 +1,3 @@
-## Sprint 45 Release
-
-**Date:** Week of Aug 28th
-
-**Release Testing Environment:** https://dahlia-exygy.herokuapp.com/
-
-**Git Branch:** `master`
-
-**Features:** see release notes https://github.com/Exygy/sf-dahlia-web/wiki
-
 ## Preference Refactor / Multi-family Short Form
 Coordinated deploy with Salesforce
 
@@ -15,16 +5,44 @@ Coordinated deploy with Salesforce
 
 **Release Testing Environment:** https://dahlia-full.herokuapp.com
 
-**Git Branch:** `multifamily`
+**Git Branch:** `master`
 
 **Features:** see below
+
+- Listings
+  - Features/rework lottery results [#128698459](https://www.pivotaltracker.com/story/show/128698459) (#696)
+  - Features/Each listing preference can have a PDF URL [#147453601](https://www.pivotaltracker.com/story/show/147453601) (#808)
+  - Features/Update lottery pdf url logic [#149973165](https://www.pivotaltracker.com/story/show/149973165) (#854)
+- Applications
+  - Features/Changing address requires user to reclaim preferences [#138866815](https://www.pivotaltracker.com/story/show/138866815) (#755)
+  - Features/Dynamic preferences without proof [#133548407](https://www.pivotaltracker.com/story/show/133548407) and [#148849677](https://www.pivotaltracker.com/story/show/148849677) (#799)
+  - Features/NRHP copy proof to Live/Work [#146338037](https://www.pivotaltracker.com/story/show/146338037) (#819)
+  - Features/Save type of proof on preference object [#149858569](https://www.pivotaltracker.com/story/show/149858569) (#832)
+  - Features/ADHP Preference #142410161 (#726)
+  - Review Screen changes for new Preferences [#140887967](https://www.pivotaltracker.com/story/show/140887967) (#714)
+  - Features/Mobile short form nav bar [#121621661](https://www.pivotaltracker.com/story/show/121621661) (#861)
+  - Features/Multifamily Application Saves New Data [#142608285](https://www.pivotaltracker.com/story/show/142608285) (#747)
+  -  Features/API Integration - Refactor saving proof of preference file attachments [#143065433](https://www.pivotaltracker.com/story/show/143065433) (#744)
+- Multifamily Autofill
+  - Features/Reset preferences and preference related questions [#141361685](https://www.pivotaltracker.com/story/show/141361685) (#772)
+  - Features/Clear community screening question [#144407791](https://www.pivotaltracker.com/story/show/144407791) (#772)
+  - Features/Reserved and priority questions are autofilled (Developmental Disabilities/Veteran/ADA) [#141277359](https://www.pivotaltracker.com/story/show/141277359) (#772)
+- Chores
+  - Chores/Translated singular/plural dynamic rendering [#144724381](https://www.pivotaltracker.com/story/show/144724381)
+ (#743)
+  - Chores/Change neighborhood match field name [#147354805](https://www.pivotaltracker.com/story/show/147354805) (#790)
+  - Chores/Keep preference ids for application preferences [#147356295](https://www.pivotaltracker.com/story/show/147356295) and [#148628153](https://www.pivotaltracker.com/story/show/148628153) (#792)
+  - Chores/Run multifamily tests against full [#150576087](https://www.pivotaltracker.com/story/show/150576087) (#859)
+
+
+----OLD------
+
 
 Preference refactor features
 - Listing Preference details on each listing details page [#128541955](https://www.pivotaltracker.com/story/show/128541955)
 - Change short-form to dynamically show preference questions based on Salesforce API listing preferences [#130778859](https://www.pivotaltracker.com/story/show/130778859)
 - Update how draft and review applications repopulate with new preferences structure [#130778971](https://www.pivotaltracker.com/story/show/130778971)
 - Change short-form submit to submit with new JSON model for preference refactor [#130778935](https://www.pivotaltracker.com/story/show/130778935)
-- Refactor saving proof of preference file attachments [#143065433](https://www.pivotaltracker.com/story/show/143065433)
 - Rework lottery results modal to account for different prefs in different order [#128698459](https://www.pivotaltracker.com/story/show/128698459)
 - Get preference PDF URL from Listing Preference [#146942095] (https://www.pivotaltracker.com/story/show/146942095)
 
@@ -45,10 +63,7 @@ Multi-family short form features
 - Rent Burden Preference > Multiple Address Subpages [#141881855](https://www.pivotaltracker.com/story/show/141881855)
 - Rent Burden Preference > Error and Dashboard States [#141737051](https://www.pivotaltracker.com/story/show/141737051)
 - Rent Burden Preference > Single Address > Multiple Household Members [#141823547](https://www.pivotaltracker.com/story/show/141823547)
-- Review Screen changes for new Preferences [#140887967](https://www.pivotaltracker.com/story/show/140887967)
 - [API Integration] Record Type is saved to short form application [#144462253](https://www.pivotaltracker.com/story/show/144462253)
-- [API Integration] Multifamily Application Saves New Data [#142608285])https://www.pivotaltracker.com/story/show/142608285)
-- Changing address requires user to reclaim preferences [#138866815](https://www.pivotaltracker.com/story/show/138866815)
 
 Autofill
  - Clear community screening question [#144407791](https://www.pivotaltracker.com/story/show/144407791)

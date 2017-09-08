@@ -58,9 +58,9 @@ Coordinated deploy with Salesforce
 
 ## Multilingual Release
 
-**Date:** As soon as Spanish translations are complete. May be released with multifamily if translations are ready. Additional translations will be released as soon as they are complete.
+**Date:** As soon as the first set of translations are complete. Additional translations will be released as soon as they are complete.
 
-**Release Testing Environment:** https://dahlia-full.herokuapp.com
+**Release Testing Environment:** https://dahlia-multilingual.herokuapp.com
 
 **Git Branch:** `multilingual`
 

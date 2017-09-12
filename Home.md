@@ -28,7 +28,7 @@ Coordinated deploy with Salesforce
   - Features/Dynamically change plural to singular [#136990503](https://www.pivotaltracker.com/story/show/136990503) (#707)
   - Features/Review Screen adds Household Details [#136993539](https://www.pivotaltracker.com/story/show/136993539) (#692)
   - Features/Record Type is saved to short form application [#144462253](https://www.pivotaltracker.com/story/show/144462253)
-
+  - Bugs/Fixes warning for leaving confirmation review pages [#150871123](https://www.pivotaltracker.com/story/show/150871123) (#880)
 - Application Preferences
   - Features/Preference refactor [#130778935](https://www.pivotaltracker.com/story/show/130778935) (#691)
   - Features/Household Preference Qualification Questions [#136990399](https://www.pivotaltracker.com/story/show/136990399) (#674)
@@ -48,6 +48,9 @@ Coordinated deploy with Salesforce
   - Features/Mobile short form nav bar [#121621661](https://www.pivotaltracker.com/story/show/121621661) (#861)
   - Features/Multifamily Application Saves New Data [#142608285](https://www.pivotaltracker.com/story/show/142608285) (#747)
   - Features/API Integration - Refactor saving proof of preference file attachments [#143065433](https://www.pivotaltracker.com/story/show/143065433) (#744)
+  - Features/Implement text wrapping on rent burden [#150647397](https://www.pivotaltracker.com/story/show/150647397) (#867)
+  - Bugs/Proof Type always Lease for Live/Work Application Preference [#150892516](https://www.pivotaltracker.com/story/show/150892516)
+  - Features/Re-prioritize preferences [#150651565](https://www.pivotaltracker.com/story/show/150651565) (#870)
 - Multifamily Autofill
   - Features/Reset preferences and preference related questions [#141361685](https://www.pivotaltracker.com/story/show/141361685) (#772)
   - Features/Clear community screening question [#144407791](https://www.pivotaltracker.com/story/show/144407791) (#772)
@@ -58,6 +61,8 @@ Coordinated deploy with Salesforce
   - Chores/Change neighborhood match field name [#147354805](https://www.pivotaltracker.com/story/show/147354805) (#790)
   - Chores/Keep preference ids for application preferences [#147356295](https://www.pivotaltracker.com/story/show/147356295) and [#148628153](https://www.pivotaltracker.com/story/show/148628153) (#792)
   - Chores/Run multifamily tests against full [#150576087](https://www.pivotaltracker.com/story/show/150576087) (#859)
+  - Chores/Adds "*/*" to angular catch all routing [#150980514](https://www.pivotaltracker.com/story/show/150980514) (#878)
+  - Chores/ada content updates [#144493425](https://www.pivotaltracker.com/story/show/150691102) (#877)
 
 
 ## Sprint 45 Release

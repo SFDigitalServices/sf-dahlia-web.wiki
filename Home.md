@@ -63,6 +63,7 @@ Coordinated deploy with Salesforce
   - Chores/Run multifamily tests against full [#150576087](https://www.pivotaltracker.com/story/show/150576087) (#859)
   - Chores/Adds "*/*" to angular catch all routing [#150980514](https://www.pivotaltracker.com/story/show/150980514) (#878)
   - Chores/ada content updates [#144493425](https://www.pivotaltracker.com/story/show/150691102) (#877)
+  - Chores/Run database migrations before deploy [#150753047](https://www.pivotaltracker.com/story/show/150753047) (#885)
 
 
 ## Sprint 45 Release

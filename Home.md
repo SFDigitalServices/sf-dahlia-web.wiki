@@ -1,6 +1,29 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
+## Sprint 47/48 Release
+
+Proposed: all accepted stories
+
+- Applications
+  - Features/Add Radio/Bus Ad referral options #149869627
+  - Features/Income voucher max limit #150646115
+  - Features/Allow draft to start at previous page #142887053
+- Listings
+  - Features/Timeouts max income listing #148866981
+  - Features/Timeouts lottery results #148867281
+- Accessibility
+  - Features/Removed h1 from top-logo, update style #131516187
+  - Features/Aria-label target blank #131557109
+  - Features/DTHP COP certificate number #145236617
+  - Features/Better seo metadata #143448949
+- Bugs
+  - Bugs/Cancelling sign out #143449501
+  - Bugs/Income page no default #149898406
+  - Bugs/Account background not full height #142714135
+  - Bugs/angular routes trailing slashes #151032576 (#884)
+  - Bugs/resetting location preferences #151313508 (#894)
+
 ## Preference Refactor / Multi-family Short Form
 Coordinated deploy with Salesforce
 

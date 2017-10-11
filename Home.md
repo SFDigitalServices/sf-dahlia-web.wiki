@@ -1,7 +1,7 @@
 # Release Notes
 __Primary New Features__ are in bold.
 
-## Sprint 47/48 Release
+## Sprint 49 Release
 
 Proposed: all accepted stories
 

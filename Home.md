@@ -7,7 +7,6 @@ Proposed: all accepted stories
 
 - Applications
   - Features/Add Radio/Bus Ad referral options #149869627
-  - Features/Income voucher max limit #150646115
   - Features/Allow draft to start at previous page #142887053
 - Listings
   - Features/Timeouts max income listing #148866981

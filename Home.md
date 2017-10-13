@@ -3,21 +3,14 @@ __Primary New Features__ are in bold.
 
 ## Sprint 49 Release
 
-* 
-* 
-* 
-* 
-
-
-
 - Applications
   - Features/Add Radio/Bus Ad referral options #149869627: Applicants can now select Radio Ad or Bus Ad as their referral source
   - Features/Allow draft to start at previous page #142887053: When re-opening a draft, you start where you left off rather than at the beginning
   - Features/DTHP COP certificate number #145236617: We now ask for COP and DTHP certificate numbers (not required fields)
-  - Features/Better seo metadata #143448949: When you share a page on Facebook or Twitter, it makes a pretty image and description/title for your followers
 - Listings: Sometimes small parts of the listing briefly don't load due to Salesforce API issues. (i.e. maximum income table, lottery results). We created fixes to let the user reload just that small part of the page, or skip to the PDF for lottery results. 
   - Features/Timeouts max income listing #148866981
   - Features/Timeouts lottery results #148867281
+  - Features/Better seo metadata #143448949: When you share a page on Facebook or Twitter, it makes a pretty image and description/title for your followers
 - Accessibility: We made two small fixes to make the site work better for visually-impaired users who use screen readers.
   - Features/Removed h1 from top-logo, update style #131516187
   - Features/Aria-label target blank #131557109

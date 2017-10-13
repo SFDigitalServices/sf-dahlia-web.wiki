@@ -3,27 +3,34 @@ __Primary New Features__ are in bold.
 
 ## Sprint 49 Release
 
-Proposed: all accepted stories
+* 
+* 
+* 
+* 
+
+
 
 - Applications
-  - Features/Add Radio/Bus Ad referral options #149869627
-  - Features/Allow draft to start at previous page #142887053
-- Listings
+  - Features/Add Radio/Bus Ad referral options #149869627: Applicants can now select Radio Ad or Bus Ad as their referral source
+  - Features/Allow draft to start at previous page #142887053: When re-opening a draft, you start where you left off rather than at the beginning
+  - Features/DTHP COP certificate number #145236617: We now ask for COP and DTHP certificate numbers (not required fields)
+  - Features/Better seo metadata #143448949: When you share a page on Facebook or Twitter, it makes a pretty image and description/title for your followers
+- Listings: Sometimes small parts of the listing briefly don't load due to Salesforce API issues. (i.e. maximum income table, lottery results). We created fixes to let the user reload just that small part of the page, or skip to the PDF for lottery results. 
   - Features/Timeouts max income listing #148866981
   - Features/Timeouts lottery results #148867281
-- Accessibility
+- Accessibility: We made two small fixes to make the site work better for visually-impaired users who use screen readers.
   - Features/Removed h1 from top-logo, update style #131516187
   - Features/Aria-label target blank #131557109
-  - Features/DTHP COP certificate number #145236617
-  - Features/Better seo metadata #143448949
 - Bugs
-  - Bugs/Cancelling sign out #143449501
-  - Bugs/Income page no default #149898406
+  - Bugs/Cancelling sign out #143449501: We fixed a bug that was signing people out when they actually hit "cancel" on sign out
+  - Bugs/Income page no default #149898406: We fixed a bug that defaulting income choice to "per year" rather than having people select between "year" and "month"
   - Bugs/Account background not full height #142714135
-  - Bugs/angular routes trailing slashes #151032576 (#884)
-  - Bugs/resetting location preferences #151313508 (#894)
-  - Bugs/Short form email validation #151134233 (#923)
-  - Bugs/Short form text field value length validation #151463182 (#924)
+  - Bugs/angular routes trailing slashes #151032576 (#884): We fixed a bug for people who make a small typo when entering a URL
+  - Bugs/resetting location preferences #151313508 (#894): If you change the address of a person who had claimed a location based preference (Live, NRHP, ADHP) we now clear out that preference and make you re-claim it and upload proof with your new address. 
+  - Bugs/Short form email validation #151134233 (#923): We fixed a bug affecting users who made typos in their email address
+  - Bugs/Short form text field value length validation #151463182 (#924): We fixed a bug affecting users who have very very long names or addresses
+
+
 
 ## Preference Refactor / Multi-family Short Form
 Coordinated deploy with Salesforce

@@ -23,6 +23,8 @@ Proposed: all accepted stories
   - Bugs/Account background not full height #142714135
   - Bugs/angular routes trailing slashes #151032576 (#884)
   - Bugs/resetting location preferences #151313508 (#894)
+  - Bugs/Short form email validation #151134233 (#923)
+  - Bugs/Short form text field value length validation #151463182 (#924)
 
 ## Preference Refactor / Multi-family Short Form
 Coordinated deploy with Salesforce

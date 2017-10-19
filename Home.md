@@ -3,19 +3,18 @@ __Primary New Features__ are in bold.
 
 ## Sprint 50 Release
 
+## Sprint 50 Release
+
 - Listings
-  - Made accordion elements (e.g. "Eligibility") more accessible to users with screen readers on mobile devices.
-    - Features/voiceover accordion ios #150933353
+  - Made accordion elements (e.g. "Eligibility") more accessible to users with screen readers on mobile devices. #150933353
 - Bugs
-  - Fixed an issue where the page jumped when clicking "share" on an iPhone.
-    - Bugs/share link notification #138358923
+  - Fixed an issue where the page jumped when clicking "share" on an iPhone. #138358923
 - Optimizations
-  - If supported by the user's browser, proof of preference will get resized before upload, making the upload process go more quickly. 
-    - Features/full/resize proof images #148837125
-  - Improved angular performance: Chores/angular ng if optimizations #146883395
+  - If supported by the user's browser, proof of preference will get resized before upload, making the upload process go more quickly. #148837125
+  - Improved angular page performance #146883395
   - Upgraded bower to 1.8.2
-  - Prevented salesforce errors when non-standard characters get put in the listing URL
-    - Chores/uri encode listing id #151411944
+  - Prevented salesforce errors when non-standard characters get put in the listing URL #151411944
+  
   
 ## Sprint 49 Release
 

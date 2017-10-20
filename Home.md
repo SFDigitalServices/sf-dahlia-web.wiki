@@ -3,6 +3,9 @@ __Primary New Features__ are in bold.
 
 ## Sprint 50 Release
 
+- Accounts
+  - Added more helpful message to indicate that you've signed out of your account. Signing out now always lands you on the sign in page. 
+    - Features/timeout login validation #148867223 
 - Listings
   - Made accordion elements (e.g. "Eligibility") more accessible to users with screen readers on mobile devices.
     - Features/voiceover accordion ios #150933353

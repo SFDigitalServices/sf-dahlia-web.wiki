@@ -6,6 +6,8 @@ __Primary New Features__ are in bold.
 - Listings
   - Made accordion elements (e.g. "Eligibility") more accessible to users with screen readers on mobile devices.
     - Features/voiceover accordion ios #150933353
+  - Updated the text on Browse Listings when you don't match for eligibility, removing the part that said the site only includes BMRs.
+    - Features/update eligibility est content #151337784
 - Bugs
   - Fixed an issue where the page jumped when clicking "share" on an iPhone.
     - Bugs/share link notification #138358923

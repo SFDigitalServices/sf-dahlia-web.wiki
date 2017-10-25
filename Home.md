@@ -3,6 +3,13 @@ __Primary New Features__ are in bold.
 
 ## Sprint 50 Release
 
+- Short Form Application
+  - Updated helper text for preferences
+    - Features/preference helper text content updates #150904564
+  - Added a percentage completion indicator when an applicant is presented with choosing which draft of their application to use
+    - Features/percentage completion for draft choice #148034253
+  - Added the ability for custom listing preferences to have proof uploaded
+    - Features/full/upload custom preference proof #147142889
 - Accounts
   - Added more helpful message to indicate that you've signed out of your account. Signing out now always lands you on the sign in page. 
     - Features/timeout login validation #148867223 
@@ -12,8 +19,18 @@ __Primary New Features__ are in bold.
   - Updated the text on Browse Listings when you don't match for eligibility, removing the part that said the site only includes BMRs.
     - Features/update eligibility est content #151337784
 - Bugs
+  - Fixed an issue where using the Sexual Orientation "Not listed" custom answer was not getting saved properly
+    - Bugs/demographic survey custom answer #149847962
   - Fixed an issue where the page jumped when clicking "share" on an iPhone.
     - Bugs/share link notification #138358923
+  - Fixed an issue where the "skip to main content" screenreader link didn't work on Safari
+    - Bugs/skip to main content safari #150678472
+  - Fixed an issue where malformed requests were triggering errors in our error tracking system
+    - Bugs/catch wrong format root request #151452799
+  - Fixed an issue where an applicant could bypass the community building screening question
+    - Bugs/community screening bypass #145653375
+  - Updated feedback form URL to be consistent between header and footer of the site
+    - Features/update feedback form #151024522
 - Optimizations
   - If supported by the user's browser, proof of preference will get resized before upload, making the upload process go more quickly. 
     - Features/full/resize proof images #148837125
@@ -21,6 +38,10 @@ __Primary New Features__ are in bold.
   - Upgraded bower to 1.8.2
   - Prevented salesforce errors when non-standard characters get put in the listing URL
     - Chores/uri encode listing id #151411944
+  - Added better JavaScript error tracking
+    - Chores/sentry js error tracking #151885025
+  - Added E2E tests for Rent Burdened preference
+    - Chores/e2e rent burdened tests #144587445
   
   
 ## Sprint 49 Release

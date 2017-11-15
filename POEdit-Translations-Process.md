@@ -1,6 +1,6 @@
 
 
-#PO-Edit / Translations
+# PO-Edit / Translations
 
 Any new translation-update pull requests gets merged to `multilingual`. This will change when `multilingual` is released, which then translation PRs gets merged to `master` 
 

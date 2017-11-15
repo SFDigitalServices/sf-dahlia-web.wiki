@@ -1,5 +1,7 @@
 Any new translation-update pull requests gets merged to `multilingual`. This will change when `multilingual` is released, which then translation PRs gets merged to `master` 
 
+> These commands can be found on `git-sync-translations` file on the `multilingual` branch.
+
 ### Step 1: Create and push new translations branch
 Run the following commands:
 ```
@@ -9,7 +11,7 @@ git branch -D translations
 git checkout -b translations
 git push origin translations --force 
 ```
-	This creates a new branch from `multilingual`  and pushes it to translations branch
+This creates a new branch from `multilingual`  and pushes it to translations branch
 	
 ### Step 2: Update new `master` content updates on PO-Edit
  Check any new updates to existing strings in `locale-en.json` vs. master. (E.g. if there is a content update feature that has been merged to master, and make sure that content has been updated in POEditor.)
@@ -38,7 +40,7 @@ curl https://poeditor.com/api/webhooks/github?api_token=925b1c73349548271f2f228f
 curl https://poeditor.com/api/webhooks/github?api_token=925b1c73349548271f2f228f8a7b3ce1&id_project=57183&language=zh-TW&operation=export_terms_and_translations
 ```
 
-     An individual commit will be made on the translations branch per curl / language
+  An individual commit will be made on the translations branch per curl / language
 
 ### Step 6: Re-sort the translations file and push again
 Run

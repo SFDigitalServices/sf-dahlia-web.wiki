@@ -23,7 +23,7 @@ This creates a new branch from `multilingual`  and pushes it to translations bra
 ### Step 3: Sync translations *to* PO-Edit
 Run: 
 ```
-	curl https://poeditor.com/api/webhooks/github?api_token=925b1c73349548271f2f228f8a7b3ce1&id_project=57183&language=en&operation=sync_terms_and_translations
+curl https://poeditor.com/api/webhooks/github?api_token=925b1c73349548271f2f228f8a7b3ce1&id_project=57183&language=en&operation=sync_terms_and_translations
 ```
 
 This adds any new terms from `locale-en.json` to POEdit. It will also delete English and non-English terms on POEdit that are no longer on `locale-en.json` . This command preserves the updates any content editors may have made.

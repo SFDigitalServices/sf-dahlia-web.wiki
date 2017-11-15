@@ -1,3 +1,7 @@
+
+
+#PO-Edit / Translations
+
 Any new translation-update pull requests gets merged to `multilingual`. This will change when `multilingual` is released, which then translation PRs gets merged to `master` 
 
 > These commands can be found on `git-sync-translations` file on the `multilingual` branch.
@@ -65,7 +69,7 @@ This will create a PR merge from `translations` to `multilingual` branch. Check 
  **FLAGS** :
 
  - If there's any diffs in English, check if someone on PO-Edit changed an already established English translation.
-   - If so, we need to see when it was updated and when we created our translation, and update PO-edit with the correct content. Doing this will result in the diff not being on the PR anymore
+   - If so, we need to see when it was updated and when we created our translation, and update PO-edit with the correct content and **re-run the syncing outlined above** . Doing this will result in the diff not being on the PR anymore
  - If there are content updates to already established terms,  we mark the foreign language translations as `fuzzy` so we don't overwrite their changes
 
 ### Step 8: Share Translations Review App with City

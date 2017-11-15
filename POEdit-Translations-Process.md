@@ -29,7 +29,7 @@ curl https://poeditor.com/api/webhooks/github?api_token=925b1c73349548271f2f228f
 This adds any new terms from `locale-en.json` to POEdit. It will also delete English and non-English terms on POEdit that are no longer on `locale-en.json` . This command preserves the updates any content editors may have made.
 
 ### Step 4:  Add relevant tags on POEdit if necessary
-If there is new content from `local-en.json`, go to POEdit and add the tag related to the terms - e.g. `short form`
+If there is new content from `local-en.json`, go to POEdit and add the tag related to the terms - e.g. `short-form`, so that translators know where to find them. For example, they are currently being told to just look for `short-form` terms to translate (as of 11/15/17).
 
 ### Step 5: Sync POEdit translations *to* translations branch 
  Commit latest translations from POE -> Github (translations branch) for all 4 languages

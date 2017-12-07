@@ -1,7 +1,7 @@
 ## Caching
 * ActiveJob - Sidekiq
-** Emails
-** File Attachments
+* * Emails
+* * File Attachments
 * Listing image generation
 * Cloudfront CDN
 * Assets (CSS/JS)

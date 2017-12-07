@@ -1,14 +1,8 @@
 # Table of Contents
 
+[[Release Notes]]
+
 [[Heroku]]
-* Add-on services
-* Logging
-* Caching
-* Etc
-* Pipeline setup
-* Corresponds to Salesforce environments
-* Review app functionality with github PRs
-* Scheduled jobs
 
 [[Application Setup]]
 

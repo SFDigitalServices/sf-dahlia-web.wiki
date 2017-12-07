@@ -1,4 +1,3 @@
-# Release Notes
 __Primary New Features__ are in bold.
 
 ## Sprint 50 Release

@@ -1,8 +1,10 @@
 # Table of Contents
 
-[[Release Notes]]
+### [[Release Notes]]
 
-[[Heroku]]
+[[Upcoming Release Plan]]
+
+## [[Heroku]]
 
 [[Application Setup]]
 
@@ -13,4 +15,6 @@
 [[Production Error/Bug Triage Process and Tools]]
 
 [[API]]
+
+[[POEdit Translations Process]]
 

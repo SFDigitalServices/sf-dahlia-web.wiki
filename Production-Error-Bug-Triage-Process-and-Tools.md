@@ -1,3 +1,3 @@
-* Sentry
-* Papertrail logging
-* Salesforce API logs
+## Sentry
+## Papertrail logging
+## Salesforce API logs

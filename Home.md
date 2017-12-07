@@ -1,4 +1,4 @@
-Table of Contents
+## Table of Contents
 
 * [[Release Notes]]
 * [[Upcoming Release Plan]]

@@ -1,8 +1,7 @@
 __Primary New Features__ are in bold.
 
 ## Multilingual Release
-- Short Form Application
-  - Updated helper text for preferences
+
 - Short Form Application
   - Replaced short form application intro "Get Started" button with translated "Begin" buttons for each available language
     - Features/Get Started and Translation Setup #141274609

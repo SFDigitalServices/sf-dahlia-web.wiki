@@ -1,5 +1,72 @@
 __Primary New Features__ are in bold.
 
+## Multilingual Release
+
+- Short Form Application
+  - Replaced short form application intro "Get Started" button with translated "Begin" buttons for each available language
+    - Features/Get Started and Translation Setup #141274609
+  - Added ability to save language selected by user for short form application to Salesforce
+    - [#143592575] Sets up applicationLanguage field to be saved/loaded from Salesforce
+  - Added language switcher to the short form
+  - Added ability to show short form warning messages in language selected for the application
+    - Multilingual: browser warnings #142184025
+  - Added error messages when user tries to enter non-Latin characters into short form fields
+    - Multilingual: Non-Latin character input error #143664229
+  - Added translation of application confirmation emails into the language selected for the application
+    - Multilingual: Confirmation Emails in Multiple Languages #141275793
+  - Added alternative language version links for short form pages to the head so that Google can provide language-aware versions of pages to users
+  - Translated repeater fields and dynamic options
+    - Chores/translate repeater fields dynamic options #120224485
+  - Updated field name for the neighborhood preference match field
+    - Chores/qa/change neighborhood match field name #147354805
+  - Added translation strings for some phrases in the short form
+    - Features/translations strings for missing terms #152501509
+  - Added ability to upload proof files for custom preferences
+    - Features/full/upload custom preference proof #147142889
+  - Added custom preferences with proof to the short form review page
+    -  Features/add custom preferences to review page #150908564
+  - Added a section for the Alice Griffith Housing Development Resident Preference to the Documents Checklist page
+    - Hotfix/view doc list alice griffith pref #153262039
+
+- Listings
+  - Added ability for user to retry fetching unit data on a listing page when fetch attempt times out
+    - Features/listing unit data timeout #150277919
+
+- Multilingual/Translations
+  - Added ability to translate to Chinese
+    - Multilingual: Chinese Language Updates #141275571 - OLD END
+  - Redirect to English version of page when a translated version is not available
+    - Multilingual: Redirect to english pages when translation is not yet available #143604927
+  - Added ability to Google Translate the entire site outside of short form application
+    - Features/qa/google translate outside apps #145890855
+  - Added header message to indicate whether a page is human- or Google-translated
+    - Features/qa/translate header messaging #149528481
+  - Added translation disclaimer to language welcome pages
+  - Updated Grunt to remove empty translation strings
+  - Updated homepage link to better support language param
+  - Corrected use of zh-CH to zh-TW to refer to Chinese language
+  - Updated the translation sync script
+  - Added and updated many translation strings
+
+- Bugs
+  - Fixed use of selected language when a short form application uses autofill
+  - Fixed footer link indentation
+  - Fixed mobile nav indentation
+  - Fixed contact page to use emailRegex validation over latinRegex
+  - Added spacing between language message and language links in header to stop them from running into each other
+    - [#151078670] Translate bar spacing updates
+  - Fixed issue with the layout of the main nav menu items in different languages
+    - Chore/translation menu styles #152986069
+  - Fixed issue where the page was unable to scroll to form errors on the alternate contact type page
+    - Chores/address sentry js errors on full #152658596
+  - Fixed issue where the number and label for open waitlist slots on listing page were running into each other
+    - Bugs/waitlist numbers run into text #151338954
+  - Improved sanitization of lottery number search input and improved error messaging around same
+    - Bugs/lottery number sanitization #151411271
+
+- Optimizations
+  - Removed IE9 comments in application layout template. We don't really support IE9, so there's no reason to have IE specific markup.
+
 ## Sprint 50 Release
 
 - Short Form Application

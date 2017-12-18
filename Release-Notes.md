@@ -67,6 +67,9 @@ __Primary New Features__ are in bold.
 - Optimizations
   - Removed IE9 comments in application layout template. We don't really support IE9, so there's no reason to have IE specific markup.
 
+- Chores
+  - Features/remove css from plus housing #152650246 (#965)
+
 ## Sprint 50 Release
 
 - Short Form Application

@@ -70,6 +70,10 @@ __Primary New Features__ are in bold.
 - Chores
   - Features/remove css from plus housing #152650246 (#965)
 
+## Hotfix 2018-01-05 Release
+
+- Bugs/Lottery results not reset between listings #154073260 (#978)
+
 ## Sprint 50 Release
 
 - Short Form Application

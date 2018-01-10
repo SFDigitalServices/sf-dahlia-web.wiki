@@ -1,6 +1,10 @@
 __Primary New Features__ are in bold.
 
-## Multilingual Release
+## Urgent Feature 2018-01-10 Release
+
+- Features/hardcode sro text for merry go round #154188736 #982
+
+## 2018-01-09 Multilingual Release
 
 - Short Form Application
   - Replaced short form application intro "Get Started" button with translated "Begin" buttons for each available language
@@ -69,10 +73,6 @@ __Primary New Features__ are in bold.
 
 - Chores
   - Features/remove css from plus housing #152650246 (#965)
-
-## Urgent Feature 2018-01-10 Release
-
-- Features/hardcode sro text for merry go round #154188736 #982
 
 ## Hotfix 2018-01-05 Release
 

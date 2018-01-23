@@ -1,5 +1,9 @@
 __Primary New Features__ are in bold.
 
+## Urgent Feature 2018-01-17 Release
+- Deploy Rails Autoscaling to accommodate traffic spikes
+  - Chores/autoscaling #153524675
+
 ## Urgent Feature 2018-01-10 Release
 
 - Features/hardcode sro text for merry go round #154188736 #982

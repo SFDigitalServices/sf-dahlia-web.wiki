@@ -1,5 +1,58 @@
 __Primary New Features__ are in bold.
 
+## Next Release: Features to be released (post 1-17-18 Release)
+
+### Features
+**Site-Wide**
+
+ - Build custom modal alert box design
+	- Features/modals not popups #141341079 
+ - Add browser alert to bring user back to DAHLIA page if DAHLIA page has timed out
+	- Features/timeout browser alert #149616677
+- Disable button on delete application, application update submit, and reset password button on submit
+	- Features/disable buttons on submit #151966642
+
+**Short Form Application**
+
+ - As logged-in user app will auto save short-form application periodically (every 1 min) 
+	 - Features/auto save #120727073
+ - Shows alternate layout to sign-in-before-submit page if you already had an account with the same email on app
+	 - Features/full/dynamic sign in before submit #146654295
+ - Adds short form header to community screening page
+	 - Features/add short form header to community screening page #152007104
+ - Change order of demographic questions
+	 - [#152530876] - Update order of demographic questions
+ - Update styling of preference section
+	 - Features/adjust preference margins #144560427 
+
+**Account**
+
+ -  Adds inactivity timeout message to sign-in page
+	- Features/timeout message on login #150898679
+-  Updated wording of warning when leaving application
+	- Features/modify sign out warning #151959502
+
+**Listings**
+- If lottery buckets request timesout replace the "View Lottery Results" button with the "Download Lottery Results" button that points to PDF of lottery results 
+	- Features/lottery buckets timeout #151458539 
+
+### Bugs
+- Receive password validation error when clicking Forgot Password
+  - Bugs/password validation error #149080023
+  
+
+
+### Chores
+
+ -  Refactor setup of API rescue_from Faraday::ClientError
+	 - Chores/improve api controller error handling #151409214
+- Adds listing_id when capturing Faraday exceptions in CacheService
+	- Chores/Error tracking for listing cache jobs #151452564
+-  Update rent burden preference naming in comp, routes and templates
+	- Chores/rent burdened rename #151065657 
+
+	
+
 ## Urgent Feature 2018-01-17 Release
 - Deploy Rails Autoscaling to accommodate traffic spikes
   - Chores/autoscaling #153524675

@@ -53,7 +53,7 @@ __Primary New Features__ are in bold.
 
 ## Urgent Feature 2018-01-24 Release
 
--  Adds temporary housing survey link
+- Adds temporary housing survey link
   - Features/housing survey link #154094944 (#989)
 
 ## Urgent Temp Feature 2018-01-24 Release

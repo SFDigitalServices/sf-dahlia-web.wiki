@@ -51,6 +51,11 @@ __Primary New Features__ are in bold.
 -  Update rent burden preference naming in comp, routes and templates
 	- Chores/rent burdened rename #151065657 
 
+## Urgent Feature 2018-01-24 Release
+
+-  Adds temporary housing survey link
+  - Features/housing survey link #154094944 (#989)
+
 ## Urgent Temp Feature 2018-01-24 Release
 
 - Temp hardcode max household value for Merry Go Round SRO listing

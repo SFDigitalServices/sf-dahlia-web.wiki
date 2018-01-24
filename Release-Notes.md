@@ -51,7 +51,10 @@ __Primary New Features__ are in bold.
 -  Update rent burden preference naming in comp, routes and templates
 	- Chores/rent burdened rename #151065657 
 
-	
+## Urgent Feature 2018-01-23 Release
+
+- Update Nokogiri version to address security vulnerability alert received same day
+  - Chores/update nokogiri #154579758 #988
 
 ## Urgent Feature 2018-01-17 Release
 - Deploy Rails Autoscaling to accommodate traffic spikes

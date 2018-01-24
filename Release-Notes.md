@@ -51,6 +51,14 @@ __Primary New Features__ are in bold.
 -  Update rent burden preference naming in comp, routes and templates
 	- Chores/rent burdened rename #151065657 
 
+## Urgent Temp Feature 2018-01-24 Release
+
+- Temp hardcode max household value for Merry Go Round SRO listing
+ - Features/hardcode max household for merry go round #154608503
+
+- Update Nokogiri version to address security vulnerability alert received same day
+  - Chores/update nokogiri #154579758 #988
+
 ## Urgent Feature 2018-01-23 Release
 
 - Update Nokogiri version to address security vulnerability alert received same day

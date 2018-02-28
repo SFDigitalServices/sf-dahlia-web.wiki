@@ -1,7 +1,7 @@
 __Primary New Features__ are in bold.
 
 ## 2018-02-27 Urgent Release
-   - Chores/updated-geocoder-nrhp-endpoints-#155207612  …
+   - Chores/updated-geocoder-nrhp-endpoints-#155207612 
       - [#155207612] - Update geocoder/nrhp endpoints
 
 ## 2018-02-21 Release

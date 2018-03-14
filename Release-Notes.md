@@ -1,5 +1,9 @@
 __Primary New Features__ are in bold.
 
+## 2018-03-14 Urgent Release
+   - Features/hardcode remove sro note #155946508 
+      - [#155946508] Adds hardcoded removal of SRO notice for 1335 Folsom Street listing
+
 ## 2018-02-27 Urgent Release
    - Chores/updated-geocoder-nrhp-endpoints-#155207612 
       - [#155207612] - Update geocoder/nrhp endpoints

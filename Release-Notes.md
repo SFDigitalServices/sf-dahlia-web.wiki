@@ -3,47 +3,42 @@ __Primary New Features__ are in bold.
 ## Post 02-21 Release (Date TBD)
 
   ### Features
-    **Sitewide**
-  
-    - Implement changeable and triggerable red bar alert message on homepage
-      - Features/Site wide alert message #155867833
-    - Translation Menu behavior update on language welcome pages
-      - Features/language switcher behavior on welcome pages #154187395
-    - Keep place as user is navigating back and forth between single listing and browse listing.
-      - Features/navigating back and forth accordions #149904145
+  **Sitewide**
+  - Implement changeable and triggerable red bar alert message on homepage
+    - Features/Site wide alert message #155867833
+  - Translation Menu behavior update on language welcome pages
+    - Features/language switcher behavior on welcome pages #154187395
+  - Keep place as user is navigating back and forth between single listing and browse listing.
+    - Features/navigating back and forth accordions #149904145
 
   **Listing Details**
-  
-    - Remove "May be higher for lower credit scores" under Deposit when viewing MF listing details
-      - Features/listing deposit details #151337450
-    - Prevent user from applying online on a listing when lottery status is "completed"
-      - Features/prevent applying when lottery complete #150903276
-    - Bypass cache on listing data for staff using Web Preview button in Salesforce
-      - Features/bypass cache with listing preview #150861671
+  - Remove "May be higher for lower credit scores" under Deposit when viewing MF listing details
+    - Features/listing deposit details #151337450
+  - Prevent user from applying online on a listing when lottery status is "completed"
+    - Features/prevent applying when lottery complete #150903276
+  - Bypass cache on listing data for staff using Web Preview button in Salesforce
+    - Features/bypass cache with listing preview #150861671
 
 
   **Accounts**
-  
-    - Add "Lottery Results" button to My Applications after lottery
-      - Features/add lottery results button to my applications #152122952
+  - Add "Lottery Results" button to My Applications after lottery
+    - Features/add lottery results button to my applications #152122952
 
   **Pages**
-  
-    - Change assistance email address
-      - Features/update additional assistance address #152821491
+  - Change assistance email address
+    - Features/update additional assistance address #152821491
 
   **Pattern Library Updates**
-  
-    - Update Existing Modal Component to Support LAP Modal Styles
-      - Features/modal-#155606680
+  - Update Existing Modal Component to Support LAP Modal Styles
+    - Features/modal-#155606680
 
   **Emailer**
-  
   - HBMR team member no longer receives Geocoder fail emails
     - Features/remove geocoder fail emails #151690364
   - Update from-address for automated emails
     - Features/full/do not reply email #146741427
     - Features/Do not reply email - fix tests #146741427
+
 
   ### Chores
     - Autosave feature toggle

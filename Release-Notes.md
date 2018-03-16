@@ -1,5 +1,104 @@
 __Primary New Features__ are in bold.
 
+## Post 02-21 Release (Date TBD)
+
+  ### Features
+  **Sitewide**
+    - Implement changeable and triggerable red bar alert message on homepage
+      - Features/Site wide alert message #155867833
+    - Translation Menu behavior update on language welcome pages
+      - Features/language switcher behavior on welcome pages #154187395
+    - Keep place as user is navigating back and forth between single listing and browse listing.
+      - Features/navigating back and forth accordions #149904145
+
+  **Listing Details**
+    - Remove "May be higher for lower credit scores" under Deposit when viewing MF listing details
+      - Features/listing deposit details #151337450
+    - Prevent user from applying online on a listing when lottery status is "completed"
+      - Features/prevent applying when lottery complete #150903276
+    - Bypass cache on listing data for staff using Web Preview button in Salesforce
+      - Features/bypass cache with listing preview #150861671
+
+
+  **Accounts**
+    - Add "Lottery Results" button to My Applications after lottery
+      - Features/add lottery results button to my applications #152122952
+
+  **Pages**
+    - Change assistance email address
+      - Features/update additional assistance address #152821491
+
+  **Pattern Library Updates**
+    - Update Existing Modal Component to Support LAP Modal Styles
+      - Features/modal-#155606680
+
+  **Emailer**
+  - HBMR team member no longer receives Geocoder fail emails
+    - Features/remove geocoder fail emails #151690364
+  - Update from-address for automated emails
+    - Features/full/do not reply email #146741427
+    - Features/Do not reply email - fix tests #146741427
+
+
+  ### Chores
+    - Autosave feature toggle
+      - Chores/autosave feature toggle #154972433
+    - Update Rubocop code linter
+      - Chores/Update rubocop #153300270
+    - Loading and error states for preferences calls in listing details page
+      - Features/listing detail preference timeout #150277910
+    - Show which proof document was uploaded for preference in submitted application details
+      - Features/show proof document on submitted app #151532001
+    - Email user a link to their saved draft application
+      - Features/email draft link #135807091
+    - Remove sign in before submit feature
+      - Chores/remove sign in before submit #154821728
+      - It was decided that the feature in story #146654295 was no longer desired because the functionality it provides has been superseded by a newer feature, story #152331095.
+    - Post-Salesforce-refresh process
+      - Chores/do post salesforce refresh process #155570850
+    - Code updated for JS errors related to preferences
+      - Chores/preference js errors #154983384
+    - Application Summary: re-order information to match application
+      - Features/reorder summary to match application #150897690
+    - Include error message, when provided, in error alert
+      - Features/salesforce error in alert #151138937
+    - Update contact info for some housing counselors
+      - Chore/update counselor contact#156029161
+
+  ### Bugs
+    - Fix modal popups for mobile and cross browser
+      - Features/modals not popups #141341079
+    - Disable submit buttons not working on delete draft.
+      - Bugs/disable app delete button after delete #154788885
+    - Move gender question before sex at birth question
+      - Bugs/gender question order in short form demographics #154827675
+    - Fix Google Translate broken in IE
+      - Bugs/google translate broken in ie #154653504
+    - Selecting "Yes" on workInSF doesn't re-check your eligibility when you've almost finished your application
+      - Bugs/selecting yes on live work #151111920
+    - Fix Button overflow container in Filipino translation
+      - Bugs/button overflows container in filipino #154188183
+    - Update locator name property from attirbute name change
+      - Bugs/Updates locator name property for geocoding service #155663674
+    - Fix language switching display of application review page
+      - Bugs/language switch breaks app review page #154187470
+    - Live/Work Preference Opt Out is canceled (bug on dahila-full)
+      - Bugs/Live-Work opt out canceled incorrectly #155714607
+    - Fix lottery modal persistence between pages
+      - Bugs/lottery-modal-persists-btwn-pages-#154099453
+    - Fix housing counsel page printing
+      - Bugs/housing counselor page printing incorrectly #152625990
+    - Fix My Account menu styling
+      - Bugs/my account menu styling wrong #154187497
+    - Fix language switching on short form confirmation page
+      - Bugs/language switch doesnt work on confirmation page #154187409
+    - Prevent Angular from retrying over and over if it can't retrieve listings.json or locale-en.json
+      - Bugs/angular infinite retry loop #151027145
+    - Prevent needing to go directly to application confirmation page
+      - Bugs/can go straight to confirmation page #150870824
+
+
+
 ## 2018-03-14 Urgent Release
    - Features/hardcode remove sro note #155946508 
       - [#155946508] Adds hardcoded removal of SRO notice for 1335 Folsom Street listing

@@ -3,7 +3,8 @@ __Primary New Features__ are in bold.
 ## Post 02-21 Release (Date TBD)
 
   ### Features
-  **Sitewide**
+    **Sitewide**
+  
     - Implement changeable and triggerable red bar alert message on homepage
       - Features/Site wide alert message #155867833
     - Translation Menu behavior update on language welcome pages
@@ -12,6 +13,7 @@ __Primary New Features__ are in bold.
       - Features/navigating back and forth accordions #149904145
 
   **Listing Details**
+  
     - Remove "May be higher for lower credit scores" under Deposit when viewing MF listing details
       - Features/listing deposit details #151337450
     - Prevent user from applying online on a listing when lottery status is "completed"
@@ -21,24 +23,27 @@ __Primary New Features__ are in bold.
 
 
   **Accounts**
+  
     - Add "Lottery Results" button to My Applications after lottery
       - Features/add lottery results button to my applications #152122952
 
   **Pages**
+  
     - Change assistance email address
       - Features/update additional assistance address #152821491
 
   **Pattern Library Updates**
+  
     - Update Existing Modal Component to Support LAP Modal Styles
       - Features/modal-#155606680
 
   **Emailer**
+  
   - HBMR team member no longer receives Geocoder fail emails
     - Features/remove geocoder fail emails #151690364
   - Update from-address for automated emails
     - Features/full/do not reply email #146741427
     - Features/Do not reply email - fix tests #146741427
-
 
   ### Chores
     - Autosave feature toggle

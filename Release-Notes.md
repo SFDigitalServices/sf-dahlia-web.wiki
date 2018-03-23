@@ -19,7 +19,6 @@ __Primary New Features__ are in bold.
   - Bypass cache on listing data for staff using Web Preview button in Salesforce
     - Features/bypass cache with listing preview #150861671
 
-
   **Accounts**
   - Add "Lottery Results" button to My Applications after lottery
     - Features/add lottery results button to my applications #152122952
@@ -39,6 +38,8 @@ __Primary New Features__ are in bold.
     - Features/full/do not reply email #146741427
     - Features/Do not reply email - fix tests #146741427
 
+  **Applications**
+  - **Features/include session id in application #148860651**
 
   ### Chores
   - Autosave feature toggle

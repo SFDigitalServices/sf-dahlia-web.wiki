@@ -65,6 +65,8 @@ __Primary New Features__ are in bold.
     - Features/salesforce error in alert #151138937
   - Update contact info for some housing counselors
     - Chore/update counselor contact#156029161
+  - Fix problems with duplicate applications because of shared request settings
+    - Chores/use instantiated objects #152047375
 
   ### Bugs
   - Fix modal popups for mobile and cross browser

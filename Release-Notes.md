@@ -99,6 +99,7 @@ __Primary New Features__ are in bold.
     - Bugs/angular infinite retry loop #151027145
   - Prevent needing to go directly to application confirmation page
     - Bugs/can go straight to confirmation page #150870824
+  - Bugs/preference proof uploader stalls on too large files #154041775
 
 ## 2018-03-14 Urgent Release
    - Features/hardcode remove sro note #155946508 

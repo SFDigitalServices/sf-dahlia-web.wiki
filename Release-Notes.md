@@ -10,6 +10,8 @@ __Primary New Features__ are in bold.
     - Features/language switcher behavior on welcome pages #154187395
   - Keep place as user is navigating back and forth between single listing and browse listing.
     - Features/navigating back and forth accordions #149904145
+  - Fix modal popups for mobile and cross browser
+    - Features/modals not popups #141341079
 
   **Listing Details**
   - Remove "May be higher for lower credit scores" under Deposit when viewing MF listing details
@@ -42,14 +44,18 @@ __Primary New Features__ are in bold.
 
   **Applications**
   - **Features/include session id in application #148860651**
-
-  ### Chores
-  - Update Rubocop code linter
-    - Chores/Update rubocop #153300270
   - Show which proof document was uploaded for preference in submitted application details
     - Features/show proof document on submitted app #151532001
   - Email user a link to their saved draft application
     - Features/email draft link #135807091
+  - Application Summary: re-order information to match application
+    - Features/reorder summary to match application #150897690
+  - Include error message, when provided, in error alert
+    - Features/salesforce error in alert #151138937
+
+  ### Chores
+  - Update Rubocop code linter
+    - Chores/Update rubocop #153300270
   - Remove sign in before submit feature
     - Chores/remove sign in before submit #154821728
     - It was decided that the feature in story #146654295 was no longer desired because the functionality it provides has been superseded by a newer feature, story #152331095.
@@ -57,18 +63,12 @@ __Primary New Features__ are in bold.
     - Chores/do post salesforce refresh process #155570850
   - Code updated for JS errors related to preferences
     - Chores/preference js errors #154983384
-  - Application Summary: re-order information to match application
-    - Features/reorder summary to match application #150897690
-  - Include error message, when provided, in error alert
-    - Features/salesforce error in alert #151138937
   - Update contact info for some housing counselors
     - Chore/update counselor contact#156029161
   - Fix problems with duplicate applications because of shared request settings
     - Chores/use instantiated objects #152047375
 
   ### Bugs
-  - Fix modal popups for mobile and cross browser
-    - Features/modals not popups #141341079
   - Disable submit buttons not working on delete draft.
     - Bugs/disable app delete button after delete #154788885
   - Move gender question before sex at birth question

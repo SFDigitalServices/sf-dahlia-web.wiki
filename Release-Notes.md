@@ -42,8 +42,6 @@ __Primary New Features__ are in bold.
   - **Features/include session id in application #148860651**
 
   ### Chores
-  - Autosave feature toggle
-    - Chores/autosave feature toggle #154972433
   - Update Rubocop code linter
     - Chores/Update rubocop #153300270
   - Loading and error states for preferences calls in listing details page
@@ -158,7 +156,9 @@ __Primary New Features__ are in bold.
 - Adds listing_id when capturing Faraday exceptions in CacheService
 	- Chores/Error tracking for listing cache jobs #151452564
 -  Update rent burden preference naming in comp, routes and templates
-	- Chores/rent burdened rename #151065657 
+	- Chores/rent burdened rename #151065657
+- Autosave feature toggle
+        - Chores/autosave feature toggle #154972433
 
 ## Urgent Feature 2018-01-24 Release
 

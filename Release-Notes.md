@@ -18,6 +18,8 @@ __Primary New Features__ are in bold.
     - Features/prevent applying when lottery complete #150903276
   - Bypass cache on listing data for staff using Web Preview button in Salesforce
     - Features/bypass cache with listing preview #150861671
+  - Loading and error states for preferences calls in listing details page
+    - Features/listing detail preference timeout #150277910
 
   **Accounts**
   - Add "Lottery Results" button to My Applications after lottery
@@ -44,8 +46,6 @@ __Primary New Features__ are in bold.
   ### Chores
   - Update Rubocop code linter
     - Chores/Update rubocop #153300270
-  - Loading and error states for preferences calls in listing details page
-    - Features/listing detail preference timeout #150277910
   - Show which proof document was uploaded for preference in submitted application details
     - Features/show proof document on submitted app #151532001
   - Email user a link to their saved draft application

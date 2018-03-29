@@ -99,6 +99,10 @@ __Primary New Features__ are in bold.
     - Bugs/can go straight to confirmation page #150870824
   - Bugs/preference proof uploader stalls on too large files #154041775
 
+## 2018-03-29 Urgent Release
+   - Features/remove survey link #156174119 
+      - [#156174119] Removes survey link from home page banner
+
 ## 2018-03-14 Urgent Release
    - Features/hardcode remove sro note #155946508 
       - [#155946508] Adds hardcoded removal of SRO notice for 1335 Folsom Street listing

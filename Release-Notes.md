@@ -1,11 +1,5 @@
 __Primary New Features__ are in bold.
 
-Chores/use instantiated objects #152047375
-Log errors when retrying Salesforce requests
-Bugs/scroll position maintained on home page #156241951
-Bugs/listing cache not refreshed #156284730 
-
-
 ## 2018-4-4 Release
 
   ### Features
@@ -60,6 +54,7 @@ Bugs/listing cache not refreshed #156284730
     - Features/salesforce error in alert #151138937
 
   ### Chores
+  - Log errors when retrying Salesforce requests
   - Update Rubocop code linter
     - Chores/Update rubocop #153300270
   - Remove sign in before submit feature
@@ -77,6 +72,8 @@ Bugs/listing cache not refreshed #156284730
     - Chores/Update tests after Salesforce refresh #156412782
 
   ### Bugs
+  - Fix when English in nav jumps user to bottom of page 
+    - Bugs/scroll position maintained on home page #156241951
   - Disable submit buttons not working on delete draft.
     - Bugs/disable app delete button after delete #154788885
   - Move gender question before sex at birth question
@@ -106,6 +103,8 @@ Bugs/listing cache not refreshed #156284730
   - Prevent needing to go directly to application confirmation page
     - Bugs/can go straight to confirmation page #150870824
   - Bugs/preference proof uploader stalls on too large files #154041775
+  - FixListing cache not refreshed by rake job
+    - Bugs/listing cache not refreshed #156284730 
 
 ## 2018-03-22 Urgent Release
   - Remove the standard SRO note, eligibility section should show info for 1 and 2 households, and Occupancy section message should show max of 2 instead of 1 for 750 Harrison St.

@@ -67,6 +67,8 @@ __Primary New Features__ are in bold.
     - Chore/update counselor contact#156029161
   - Fix problems with duplicate applications because of shared request settings
     - Chores/use instantiated objects #152047375
+  - Update tests after a Salesforce refresh
+    - Chores/Update tests after Salesforce refresh #156412782
 
   ### Bugs
   - Disable submit buttons not working on delete draft.

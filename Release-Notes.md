@@ -1,6 +1,6 @@
 __Primary New Features__ are in bold.
 
-## 2018-4-4 Release
+## 2018-04-04 Release
 
   ### Features
   **Sitewide**

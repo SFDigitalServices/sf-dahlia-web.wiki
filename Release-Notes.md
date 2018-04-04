@@ -103,7 +103,7 @@ __Primary New Features__ are in bold.
   - Prevent needing to go directly to application confirmation page
     - Bugs/can go straight to confirmation page #150870824
   - Bugs/preference proof uploader stalls on too large files #154041775
-  - FixListing cache not refreshed by rake job
+  - Fix listing cache not refreshed by rake job
     - Bugs/listing cache not refreshed #156284730 
 
 ## 2018-03-22 Urgent Release

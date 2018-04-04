@@ -1,5 +1,11 @@
 __Primary New Features__ are in bold.
 
+Chores/use instantiated objects #152047375
+Log errors when retrying Salesforce requests
+Bugs/scroll position maintained on home page #156241951
+Bugs/listing cache not refreshed #156284730 
+
+
 ## 2018-4-4 Release
 
   ### Features
@@ -100,6 +106,10 @@ __Primary New Features__ are in bold.
   - Prevent needing to go directly to application confirmation page
     - Bugs/can go straight to confirmation page #150870824
   - Bugs/preference proof uploader stalls on too large files #154041775
+
+## 2018-03-22 Urgent Release
+  - Remove the standard SRO note, eligibility section should show info for 1 and 2 households, and Occupancy section message should show max of 2 instead of 1 for 750 Harrison St.
+    - Features/Hardcoded cases for 750 Harrison Street #155946534
 
 ## 2018-03-29 Urgent Release
    - Features/remove survey link #156174119 

@@ -2,11 +2,14 @@ __Primary New Features__ are in bold.
 
 ## 2018-04-13 Feature and Urgent Release
 
+### Features
   **Sitewide**
-  - Implements fix for signing out user completely from short form
-    - Bugs/user session timeout alert after logout #155419764 
   - Update listing email alert sign up url
     - Features/housing email signup url update #156773401
+
+  **Accounts**
+  - Implements fix for signing out user completely from short form
+    - Bugs/user session timeout alert after logout #155419764 
 
 ## 2018-04-04 Release
 

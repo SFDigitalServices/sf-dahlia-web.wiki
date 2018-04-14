@@ -1,6 +1,6 @@
 __Primary New Features__ are in bold.
 
-## 2018-04-13 Urgent Release
+## 2018-04-13 Feature and Urgent Release
 
   **Sitewide**
   - Implements fix for signing out user completely from short form

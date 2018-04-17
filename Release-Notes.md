@@ -11,7 +11,7 @@ __Primary New Features__ are in bold.
   - Implements fix for signing out user completely from short form
     - Bugs/user session timeout alert after logout #155419764 
 
-## 2018-04-04 Release
+## 2018-04-05 Release
 
   ### Features
   **Sitewide**

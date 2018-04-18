@@ -4,15 +4,6 @@ __Primary New Features__ are in bold.
    - Chores/hotfix-unwanted-autosaves-#156866164 
       - [#156866164] Adds temp hotfix to prevent unwanted POST autosaves from completing
 
-### Features
-  **Sitewide**
-  - Update listing email alert sign up url
-    - Features/housing email signup url update #156773401
-
-  **Accounts**
-  - Implements fix for signing out user completely from short form
-    - Bugs/user session timeout alert after logout #155419764 
-
 ## 2018-04-13 Feature and Urgent Release
 
 ### Features

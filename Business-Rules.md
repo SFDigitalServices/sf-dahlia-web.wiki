@@ -27,7 +27,7 @@ Rules for step #2, boundary matching:
 
 #### In the Angular app
 Map for how to set the application member's `preferenceAddressMatch` value based on the `boundary_match` value returned by the Rails app:
-- `boundary_match: true`: set `preferenceAddressMatch` to 'Matched'
-- `boundary_match: false`: set `preferenceAddressMatch` to 'Not Matched'
-- `boundary_match: null`: set `preferenceAddressMatch` to ''
-- Rails app returns error response: set `preferenceAddressMatch` to ''
+- `boundary_match: true`: set `preferenceAddressMatch` to "Matched"
+- `boundary_match: false`: set `preferenceAddressMatch` to "Not Matched"
+- `boundary_match: null`: set `preferenceAddressMatch` to ""
+- Rails app returns error response: set `preferenceAddressMatch` to ""

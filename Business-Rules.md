@@ -1,10 +1,12 @@
 This section is for documenting business rules that are defined by the city and SME. This section can be further organized into subpages as more information is added to it.
 
-# Short Form Application
+## Short Form Application
 
-## Geocoding and Boundary Matching
+### Geocoding and Boundary Matching
 
-The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications.
+The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications. The actual geocoding and boundary matching is done in the Rails app. It returns response data to the Angular app, which then uses that data to set values on the application.
+
+#### In the Rails app
 
 Rules for entire process:
 

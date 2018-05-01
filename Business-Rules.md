@@ -4,7 +4,7 @@ This section is for documenting business rules that are defined by the city and 
 
 ### Geocoding and Boundary Matching
 
-The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications. The actual geocoding and boundary matching is done in the Rails app. It returns response data to the Angular app, which then uses that data to set values on the application.
+The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications. The actual geocoding and boundary matching is done in the Rails app. It returns the resultant data to the Angular app, which then uses that data to set values on the application.
 
 #### In the Rails app
 
@@ -24,3 +24,10 @@ Rules for step #2, boundary matching:
 - If the listing has the NRHP preference, it should be put through the boundary matching process. If it does not have the ADHP preference as well, then the boundary matching process should use the string `ADHP` as the project ID. The boundary match value should be either `true` if the address is a match or `false` if the address is not a match.
 - A production listing is supposed to never have both the ADHP and the NRHP preference, so there is no business rule around how to boundary match for such a listing. In practice, given the current implementation, if a listing ever happened to have both preferences, the implementation would prioritize the ADHP preference and use the string `ADHP` as the project ID in boundary matching. The NRHP preference and the listing project ID would effectively be ignored and not used in boundary matching.
 - If an error occurs during the boundary matching process, it should return `nil` as the match value.
+
+#### In the Angular app
+Map for how to set the application member's `preferenceAddressMatch` value based on the `boundary_match` value returned by the Rails app:
+- `boundary_match: true`: set `preferenceAddressMatch` to 'Matched'
+- `boundary_match: false`: set `preferenceAddressMatch` to 'Not Matched'
+- `boundary_match: null`: set `preferenceAddressMatch` to ''
+- Rails app returns error response: set `preferenceAddressMatch` to ''

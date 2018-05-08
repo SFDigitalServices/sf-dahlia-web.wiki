@@ -4,7 +4,9 @@ This section is for documenting business rules that are defined by the city and 
 
 ### Geocoding and Boundary Matching
 
-The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications. The actual geocoding and boundary matching is done in the Rails app. It returns the resultant data to the Angular app, which then uses that data to set values on the application.
+The geocoding and boundary matching process is a two-step process that is applied to some addresses entered into short form applications. During the process of a user filling out a short form application, the Angular app will put some addresses the user enters through the geocoding and boundary matching process. The actual geocoding and boundary matching is done in the Rails app. It returns the resultant data to the Angular app. The data contains address geocoding information, and information on whether the address matches - i.e., falls within - a given geographical boundary for the purposes of qualifying for certain preferences. The Angular app then adds both the geocoding and boundary matching information to the application. 
+
+The geocoding information is used within the DAHLIA app to perform the boundary matching process, and then it is sent to and saved in Salesforce as part of the short form application. The geocoding information is later used by the city for various other purposes not related to boundary matching.
 
 #### In the Rails app
 

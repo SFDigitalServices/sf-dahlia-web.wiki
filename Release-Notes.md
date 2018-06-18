@@ -1,5 +1,31 @@
 __Primary New Features__ are in bold.
 
+## 2018-06-18 Sign-in Mini Epic & Alice Griffith Release
+
+### Sign-in mini epic features:
+- Sign-in while filling out application when account details are different has user update account details
+  - Features/short-form-save-primary-change-logic-#151462070
+- Sign-in while filling out application when account DOB disqualifies you gives option to continue as guest or create new account
+  - Features/short-form-save-primary-change-logic-#151462070
+- Sign-in at start of application for users who already have an account 
+  - Features/sign in at short form start #151462171 
+- Sign-in at start of application and reconcile existing apps
+  - Features/sign in and reconcile draft apps #152331095
+- Make 'create an account' after submission only if applicant doesn't already have one
+  - Features/dynamic app submit create account #152250445
+
+### Alice Griffith features:
+- Implement Alice Griffith preference on short form application
+    - Features/alice griffith preference #157204515
+- Implement address verification for Alice Griffith preference on short form application
+    - Features/Alice Griffith preference address verification #157290273
+
+### Chores:
+- Updating navigation to use flexbox as a modifier
+  - Chores/refactor-navigation-#155053050
+- Truncate file body logging
+  - Chores/truncate file body logging #157605668
+
 ## 2018-04-18 Hotfix Release
    - Chores/hotfix-unwanted-autosaves-#156866164 
       - [#156866164] Adds temp hotfix to prevent unwanted POST autosaves from completing

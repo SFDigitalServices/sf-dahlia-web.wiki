@@ -26,6 +26,10 @@ __Primary New Features__ are in bold.
 - Truncate file body logging
   - Chores/truncate file body logging #157605668
 
+### Bug Fixes:
+- Fix back button on rent burden page on Short Form application
+  - Bugs/Assisted Housing/Rent Burdened preference back button #155416864
+
 ## 2018-04-18 Hotfix Release
    - Chores/hotfix-unwanted-autosaves-#156866164 
       - [#156866164] Adds temp hotfix to prevent unwanted POST autosaves from completing

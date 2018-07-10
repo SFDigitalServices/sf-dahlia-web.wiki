@@ -2,10 +2,6 @@
 
 # PO-Edit / Translations
 
-Any new translation-update pull requests gets merged to `multilingual`. This will change when `multilingual` is released, which then translation PRs gets merged to `master` 
-
-> These commands can be found on `git-sync-translations` file on the `multilingual` branch.
-
 ### Step 1: Create and push new translations branch
 Run the following commands:
 ```

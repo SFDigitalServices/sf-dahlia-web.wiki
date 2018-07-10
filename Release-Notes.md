@@ -28,7 +28,7 @@ This release involves updating the sign in process in the short form so that use
 - Truncate file body logging
   - Chores/truncate file body logging #157605668
 - Update tests post-refresh
- - Chores/update tests post refresh #158959437
+  - Chores/update tests post refresh #158959437
 
 ### Bug Fixes:
 - Fix back button on rent burden page on Short Form application

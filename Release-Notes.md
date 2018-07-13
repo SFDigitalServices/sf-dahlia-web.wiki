@@ -1,12 +1,13 @@
 __Primary New Features__ are in bold.
 
-## 2018-07-11 Sign-in Mini Epic & Alice Griffith Release
+## TBD - Sign-in Mini Epic & Alice Griffith Release
 
 This release involves updating the sign in process in the short form so that users can sign-in sooner in the application if they already have an account. It also involves account details reconciliation upon sign in, and prohibiting a signed-in user from continuing an application they're ineligible for due to their DOB. The release also includes the Alice Griffith preference implementation on the short form application so that the user can indicate their Alice Griffith verified address. The release also includes minor bug fixes and chores.
 
 ### Sign-in mini epic features:
 - Sign-in while filling out application when account details are different has user update account details
   - Features/short-form-save-primary-change-logic-#151462070
+  - Bugs/sign in at start loop #158572766
 - Sign-in while filling out application when account DOB disqualifies you gives option to continue as guest or create new account
   - Features/short-form-save-primary-change-logic-#151462070
 - Sign-in at start of application for users who already have an account 
@@ -19,6 +20,7 @@ This release involves updating the sign in process in the short form so that use
 ### Alice Griffith features:
 - Implement Alice Griffith preference on short form application
     - Features/alice griffith preference #157204515
+    - Bugs/Alice Griffith error when not claiming #158568611 (#1044)
 - Implement address verification for Alice Griffith preference on short form application
     - Features/Alice Griffith preference address verification #157290273
 

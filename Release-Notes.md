@@ -1,5 +1,12 @@
 __Primary New Features__ are in bold.
 
+## 2018-07-23 - Turn off autosave on Angular
+
+This release disables autosave on the angular side which resolves the issue where Preferences get refreshed incorrectly and causes looping for users who take longer than a minute to move forward in their application.
+
+### Chores
+ - Hotfix/disable autosave on angular #159252180
+
 ## 2018-07-19 - Sign-in Mini Epic & Alice Griffith Release
 
 This release involves updating the sign in process in the short form so that users can sign-in sooner in the application if they already have an account. It also involves account details reconciliation upon sign in, and prohibiting a signed-in user from continuing an application they're ineligible for due to their DOB. The release also includes the Alice Griffith preference implementation on the short form application so that the user can indicate their Alice Griffith verified address. The release also includes minor bug fixes and chores.

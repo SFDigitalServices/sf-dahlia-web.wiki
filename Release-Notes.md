@@ -1,5 +1,20 @@
 __Primary New Features__ are in bold.
 
+## 2018-08-?? Update translations, small bug fixes
+
+This release updates translations, fixes a bug with viewing listing preferences in different languages, and includes a couple of small bug fixes for bugs reported on Sentry.
+
+### Chores
+- Fix rare sentry error where listing preferences were not defined in scope when applicant attempted to save. 
+ - Chores/undefined preference errors #157264305 
+- Fix rare Sentry bug where validatedForms was becoming undefined in the "You" section of the application
+ - Chores/you section undefined errors #159019798 
+### Bugs
+- Fix the fact that listing preferences were not loading on the listing page when the language was changed.
+ - Bugs/lottery preferences language loading #159279386  
+- Fix the fact that alternate contact email field was not checking for real emails. 
+ - Bugs/alternate contact email validation #157204996
+
 ## 2018-07-23 - Turn off autosave on Angular
 
 This release disables autosave on the angular side which resolves the issue where Preferences get refreshed incorrectly and causes looping for users who take longer than a minute to move forward in their application.

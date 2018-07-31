@@ -4,6 +4,7 @@ __Primary New Features__ are in bold.
 
 This release updates translations, fixes a bug with viewing listing preferences in different languages, and includes a couple of small bug fixes for bugs reported on Sentry.
 
+- Update translations from POEditor
 ### Chores
 - Fix rare sentry error where listing preferences were not defined in scope when applicant attempted to save. 
   - Chores/undefined preference errors #157264305 

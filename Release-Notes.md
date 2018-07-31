@@ -1,6 +1,6 @@
 __Primary New Features__ are in bold.
 
-## 2018-08-?? Update translations, small bug fixes
+## 2018-08-?? - Update translations and fix small bugs
 
 This release updates translations, fixes a bug with viewing listing preferences in different languages, and includes a couple of small bug fixes for bugs reported on Sentry.
 

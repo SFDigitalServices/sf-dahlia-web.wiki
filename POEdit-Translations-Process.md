@@ -5,13 +5,13 @@
 ### Step 1: Create and push new translations branch
 Run the following commands:
 ```
-git checkout multilingual
-git pull origin multilingual
+git checkout master
+git pull origin master
 git branch -D translations
 git checkout -b translations
 git push origin translations --force 
 ```
-This creates a new branch from `multilingual`  and pushes it to translations branch
+This creates a new branch from `master`  and pushes it to translations branch
 	
 ### Step 2: Update new `master` content updates on PO-Edit
  Check any new updates to existing strings in `locale-en.json` vs. master. (E.g. if there is a content update feature that has been merged to master, and make sure that content has been updated in POEditor.)

@@ -6,14 +6,14 @@ This release updates translations, fixes a bug with viewing listing preferences 
 
 ### Chores
 - Fix rare sentry error where listing preferences were not defined in scope when applicant attempted to save. 
- - Chores/undefined preference errors #157264305 
+  - Chores/undefined preference errors #157264305 
 - Fix rare Sentry bug where validatedForms was becoming undefined in the "You" section of the application
- - Chores/you section undefined errors #159019798 
+  - Chores/you section undefined errors #159019798 
 ### Bugs
 - Fix the fact that listing preferences were not loading on the listing page when the language was changed.
- - Bugs/lottery preferences language loading #159279386  
+  - Bugs/lottery preferences language loading #159279386  
 - Fix the fact that alternate contact email field was not checking for real emails. 
- - Bugs/alternate contact email validation #157204996
+  - Bugs/alternate contact email validation #157204996
 
 ## 2018-07-23 - Turn off autosave on Angular
 

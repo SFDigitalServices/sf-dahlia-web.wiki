@@ -57,7 +57,7 @@ git push origin translations
 Run:
 ```
 # start the process of opening the PR; view the diff
-open https://github.com/Exygy/sf-dahlia-web/compare/multilingual...translations?expand=1
+open https://github.com/Exygy/sf-dahlia-web/compare/master...translations?expand=1
 ```
 
 This will create a PR merge from `translations` to `multilingual` branch. Check for flags.

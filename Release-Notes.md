@@ -1,6 +1,8 @@
 __Primary New Features__ are in bold.
 
-## 2018-08-?? - Update translations and fix small bugs
+## 2018-08-09 - Update translations and fix small bugs
+
+**Note:** This release was done with github releases, see github releases for future release notes: https://github.com/Exygy/sf-dahlia-web/releases
 
 This release updates translations, fixes a bug with viewing listing preferences in different languages, and includes a couple of small bug fixes for bugs reported on Sentry.
 

@@ -1,4 +1,4 @@
-Edit: This is being moved to Google Docs : https://docs.google.com/document/d/1XXtE7ljlmVN9H_QNcTTCfGfJnM-JAbBx7qw_VX02dqQ/edit#
+Edit: This is being moved to [Google Docs](https://docs.google.com/document/d/1XXtE7ljlmVN9H_QNcTTCfGfJnM-JAbBx7qw_VX02dqQ/edit#)
 
 # PO-Edit / Translations
 
